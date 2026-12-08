@@ -1,0 +1,15 @@
+# Lo del cliente: nunca se sube ni lo toca una actualización
+mi-negocio/*
+!mi-negocio/.gitkeep
+panel/*
+!panel/.gitkeep
+.env
+.env.*
+.claude/settings.local.json
+
+# Programas que se instalan en cada compu
+herramientas/.venv/
+herramientas/motor-video/node_modules/
+__pycache__/
+*.pyc
+.DS_Store

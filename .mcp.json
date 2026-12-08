@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "metricool": {
+      "type": "http",
+      "url": "https://ai.metricool.com/mcp"
+    },
+    "meta-ads": {
+      "type": "http",
+      "url": "https://mcp.facebook.com/ads"
+    },
+    "windsor": {
+      "type": "http",
+      "url": "https://mcp.windsor.ai/"
+    }
+  }
+}

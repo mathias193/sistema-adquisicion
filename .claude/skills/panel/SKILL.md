@@ -1,14 +1,18 @@
 ---
 name: panel
-description: Arma y abre el panel con todo lo entregado de cada negocio (estrategia, perfiles, contenido con sus imágenes y videos, página, anuncios, campañas, ventas, revisiones) y el avance del recorrido. Usar cuando la persona diga "mostrame todo", "el panel", "qué hicimos", "dónde está lo que armamos", y después de cada entrega para mantenerlo al día.
+description: Abre la oficina, la pantalla donde la persona ve a su equipo trabajando, lo que sigue, su camino, todo lo entregado (textos, imágenes, videos, página, anuncios) y los datos de su negocio. Usar cuando la persona diga "mostrame todo", "la oficina", "el panel", "qué hicimos", "dónde está lo que armamos".
 ---
 
-# Panel
+# La oficina
 
-1. Corré `python3 herramientas/panel/armar.py` (solo usa lo que ya trae la computadora).
-2. Si la persona lo pidió, abrilo: `open panel/index.html` (en Windows, `start panel\index.html`).
-3. Decile en una línea qué hay: "Tu panel: 9 de 15 pasos hechos, con la estrategia, 2 carruseles, 3 reels y tu página."
+1. Corré `bash herramientas/sistema.sh panel --abrir`. Se abre en su navegador.
+2. Decile en una línea qué hay: "Esta es tu oficina. Llevamos 4 de 13 pasos. Arriba ves lo que sigue."
 
-Después de cada entrega aprobada, volvé a correr el script sin abrirlo ni avisar: el panel queda siempre al día.
+Se actualiza sola al terminar cada respuesta y muestra en vivo quién está trabajando. No hace falta volver a abrirla ni avisar.
 
-Si el script falla, mostrá el error en una línea, corregilo y seguí: el panel nunca frena el trabajo.
+Si falla, seguí con el trabajo: la oficina nunca lo frena.
+
+**De dónde salen los datos** (respetá estos formatos):
+- El camino: la tabla de `recorrido.md`. Estado: `hecho`, `en curso`, `esperando {qué}` o `pendiente`.
+- "Esto te toca a vos": los renglones de "Pendientes de la persona" en `recorrido.md`. Cortos, en simple, una acción cada uno. Cuando lo hace, borrá el renglón.
+- El título de cada entrega: el primer título (`# `) del archivo. Que se entienda sin saber nada: "Qué contestar por WhatsApp", no "guion-venta-v2".

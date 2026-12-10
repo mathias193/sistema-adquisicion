@@ -9,7 +9,7 @@ La persona graba. Vos editás todo. Nunca le pidas que edite, que use otra app n
 
 ## 0. Equipo
 
-Corré `bash herramientas/revisar-equipo.sh`. Si algo dice FALTA, usá el skill `preparar-equipo` antes de seguir (con su OK). La primera vez tarda: avisalo.
+Corré `bash herramientas/sistema.sh revisar`. Si algo dice FALTA, usá el skill `preparar-equipo` antes de seguir (con su OK). La primera vez tarda: avisalo.
 
 ## 1. Recibir el material
 
@@ -23,7 +23,7 @@ Corré `bash herramientas/revisar-equipo.sh`. Si algo dice FALTA, usá el skill 
 Avisá: `Próximo paso: transcribir y preparar el video. Tarda unos minutos.`
 
 ```
-herramientas/.venv/bin/python herramientas/video/preparar.py <carpeta-del-video>
+bash herramientas/sistema.sh preparar <carpeta-del-video>
 ```
 
 Después mirá:
@@ -49,8 +49,8 @@ Escribí `edicion.json` en la carpeta del video.
 ## 4. Armar y renderizar
 
 ```
-herramientas/.venv/bin/python herramientas/video/armar.py <carpeta-del-video>
-bash herramientas/video/render.sh <carpeta-del-video> <nombre-final>
+bash herramientas/sistema.sh armar <carpeta-del-video>
+bash herramientas/sistema.sh render <carpeta-del-video> <nombre-final>
 ```
 
 `armar.py` imprime cada corte con su nivel de ruido: si un corte cae con más de -40 dB, revisá esa frase (puede haber quedado una palabra mordida). Si el render falla porque no encuentra una palabra, corregí el `palabra`/`n` en edicion.json.
@@ -71,7 +71,7 @@ Dura 58 s. Corté 14 repeticiones y dejé la mejor toma de cada frase.
 2. Quiero ajustar algo (decime qué: una frase, un texto, la música)
 ```
 
-Abrilo para que lo vea (`open <archivo>`). Con la aprobación: anotá en `recorrido.md` y ofrecé el siguiente paso que corresponda (programarlo en Metricool si está conectado, o usarlo en un anuncio). Publicar o programar, siempre con su "sí".
+Abrilo para que lo vea (`bash herramientas/sistema.sh abrir <archivo>`). Con la aprobación: anotá en `recorrido.md` y ofrecé el siguiente paso que corresponda (programarlo en Metricool si está conectado, o usarlo en un anuncio). Publicar o programar, siempre con su "sí".
 
 ## Ajustes típicos
 

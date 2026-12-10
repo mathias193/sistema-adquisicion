@@ -1,120 +1,88 @@
 ---
 name: diagnostico
-description: Diagnóstico de entrada del Sistema de Adquisición. Con unas preguntas cortas ubica el negocio en uno de los 4 puntos de partida (arrancando, vende sin sistema, invierte poco, mucho volumen y poca calidad), guarda la ficha del negocio y arma su recorrido paso a paso. Usar cuando la persona arranca por primera vez, cuando suma un negocio nuevo o cuando pide "rehacer el diagnóstico".
+description: Diagnóstico de entrada del Sistema de Adquisición. Mira sus redes, hace 5 preguntas como máximo, ubica el negocio en uno de los 4 puntos de partida (arrancando, vende sin sistema, invierte poco, mucho volumen y poca calidad), guarda la ficha, arma su recorrido y le deja algo listo para usar el mismo día. Usar cuando la persona arranca por primera vez, cuando suma un negocio nuevo o cuando pide "rehacer el diagnóstico".
 ---
 
 # Diagnóstico
 
 El objetivo es saber dónde está el negocio hoy para hablarle de lo que le sirve ahora. Al que recién arranca no se le habla de medición; al que tiene volumen no se le explica qué es un anuncio.
 
-## Paso 1. Preguntas
+## Paso 1. Conocer el negocio (5 preguntas como máximo)
 
-Una por mensaje. Si la persona ya dio el dato (en su primer mensaje o en una respuesta anterior), no lo vuelvas a preguntar. Si una respuesta deja claro que otra pregunta no aplica, salteala.
+Una por mensaje. Lo que ya contó o ya viste, no se pregunta. Aceptá cualquier forma de responder: "el dos", "más o menos", una historia larga o un audio transcripto. Vos lo ordenás.
 
-**Bloque 1. El negocio**
+**1.** "¿Cómo te llamás y cómo se llama tu negocio?" (si todavía no tiene nombre, seguí con lo que vende)
 
-1. ¿Cómo se llama tu negocio, y cómo te llamo a vos?
-2. ¿Qué vendés y a quién?
-   (ej: "tratamientos de ortodoncia para adultos en Rosario", "reformas de cocinas y baños en zona norte", "asesoría contable para pymes")
-3. ¿Dónde vendés?
-   ```
-   1. Solo en mi ciudad o zona (¿cuál?)
-   2. En todo mi país (¿cuál?)
-   3. A distancia, a varios países
-   ```
-4. ¿Cuánto sale lo que más vendés? Si tenés algo más caro, decime también cuánto sale.
-   (ej: "la consulta $40.000 y el tratamiento completo $900.000")
+**2.** "¿Tenés Instagram, Facebook o página? Pasame el nombre y lo miro yo. Si no tenés, decime que no y seguimos."
 
-**Bloque 2. Cómo vende hoy**
+Con eso, **mirá antes de preguntar**: su perfil, su página y su ficha en Google Maps (búsqueda web, o Claude in Chrome si está). Sacá qué vende, a quién, dónde, precios si se ven y cómo se presenta. Mostrale lo que entendiste y que corrija:
 
-Mostrá el avance: `Bloque 1 de 3 listo: {nombre}, {qué vende}, {dónde}. Ahora, cómo vendés hoy.`
+```
+Estuve mirando. Esto entendí:
 
-5. ¿Hace cuánto que vendés?
-   ```
-   1. Todavía no vendí, estoy arrancando
-   2. Menos de un año
-   3. Más de un año
-   ```
-6. ¿De dónde te llegan los clientes hoy? Podés elegir varios.
-   ```
-   1. Recomendaciones y boca a boca
-   2. Instagram u otras redes, sin pagar
-   3. Anuncios pagos
-   4. Google (me encuentran cuando buscan)
-   5. Local a la calle
-   6. Todavía no me llegan
-   ```
-7. ¿Por dónde cerrás la venta?
-   ```
-   1. WhatsApp
-   2. Llamada o videollamada
-   3. En persona
-   4. Tienda online
-   ```
-8. Más o menos, ¿cuántos clientes nuevos conseguís por mes?
+- Vendés: {…}
+- En: {…}
+- Precio: {… o "no lo encontré"}
 
-**Bloque 3. Anuncios y redes**
+¿Está bien o cambio algo?
+```
 
-Mostrá el avance: `Bloque 2 de 3 listo. Último bloque: anuncios y redes.`
+Si no pudiste ver el perfil, no insistas ni le pidas capturas: preguntale "¿Qué vendés y en qué ciudad?". Nunca inventes lo que no viste, y si hay varios negocios con el mismo nombre, confirmá cuál es.
 
-9. ¿Invertís hoy en anuncios?
-   ```
-   1. No, nunca
-   2. Probé y dejé
-   3. Sí, poco (menos de US$300 por mes o su equivalente)
-   4. Sí, más que eso
-   ```
-10. Solo si contestó 2, 3 o 4: ¿qué te pasa con los anuncios?
-    ```
-    1. Me escribe poca gente
-    2. Me escribe mucha gente, pero compra poca
-    3. Funcionan, quiero más
-    4. No sé si funcionan
-    ```
-11. ¿Cuáles son tus redes? Pasame los usuarios (Instagram, TikTok, Facebook, YouTube). Si no tenés, decime "ninguna".
-12. ¿Qué es lo que más te traba hoy? Contámelo con tus palabras.
+**3.** Solo si falta: "¿Cuánto sale, más o menos, lo que más vendés?"
+
+**4.** La que define el camino:
+
+```
+¿Cómo venís hoy con las ventas?
+
+1. Todavía no vendí, o recién arranco
+2. Vendo, pero me llegan por recomendación o de casualidad
+3. Pago publicidad y quiero que funcione mejor
+4. Me escribe mucha gente por la publicidad, pero compran pocos
+
+Escribí el número.
+```
+
+**5.** "¿Qué te gustaría lograr en los próximos tres meses? Contámelo con tus palabras." (ej: "tener la agenda llena", "vender 10 tortas por semana")
+
+Todo lo demás (cuántos clientes por mes, cuánto invierte, quién contesta el WhatsApp) lo pregunta cada paso cuando lo necesita.
 
 ## Paso 2. Ubicar el punto de partida
 
-Aplicá estas reglas en orden. La primera que se cumple, define.
-
-| Si… | Punto de partida |
+| Respuesta 4 | Punto de partida |
 |---|---|
-| Todavía no vendió (5 = 1), o vende hace menos de un año y no tiene una forma clara de conseguir clientes | **A. Arrancando** |
-| Invierte en anuncios (9 = 3 o 4) y le escribe mucha gente que no compra (10 = 2) | **D. Mucho volumen, poca calidad** |
-| Invierte en anuncios (9 = 3 o 4), cualquier otro caso | **C. Invierte poco** (si invierte más de US$300 y funciona, igual arranca por C: ordenar y después escalar) |
-| Vende, y no invierte o dejó de invertir (9 = 1 o 2) | **B. Vende sin sistema** |
+| 1 | **A. Arrancando** |
+| 2 | **B. Vende sin sistema** |
+| 3 | **C. Invierte poco** (también si invierte bastante y funciona: primero ordenar, después crecer) |
+| 4 | **D. Mucho volumen, poca calidad** |
 
-Si los datos no encajan claro en ninguno (por ejemplo, vende mucho por recomendación pero hace dos meses que arrancó), elegí el que mejor describe su problema principal (pregunta 12) y decilo.
+Si lo que contó no coincide con el número que eligió, vale lo que contó.
 
 ## Paso 3. Mostrar el diagnóstico
 
-Explicáselo en simple, con sus datos, sin tecnicismos. Formato:
+Corto y en simple. La letra del punto de partida es interna: no se la digas. Tampoco le tires los 13 pasos juntos: los ve en su oficina.
 
 ```
-Tu punto de partida: {letra}. {nombre}
+{Nombre}, ya entendí dónde estás.
 
-Por qué: {2 o 3 líneas con lo que contó}
+{2 líneas: qué está bien y qué le está frenando las ventas, con sus palabras}
 
-Lo que más te va a mover la aguja ahora: {1 línea}
+Para llegar a {lo que quiere lograr}, vamos a hacer tres cosas:
+1. Tener claro a quién venderle y qué ofrecerle
+2. Hacer que esa gente te encuentre
+3. Que cuando te escriban, compren
 
-Tu recorrido:
-1. {paso} · {para qué le sirve, en una línea}
-2. ...
+El trabajo lo hago yo. Vos me vas diciendo si te gusta.
 ```
 
 El recorrido sale de `referencias/recorridos.md`, adaptado a su caso:
 - Si no tiene redes, el paso de perfiles es "armarlos" y no "auditarlos".
 - Si vende solo en persona o en local, la página puede no ser urgente: decilo y dejala más adelante.
 - Si atiende en un local o en una zona, sumá `google-mi-negocio` después de `perfiles` (es gratis y trae consultas de gente que ya busca). Si después `meta-o-google` elige Google, es obligatorio.
-- Si contó algo en la pregunta 12 que cambia el orden (por ejemplo, "tengo una inauguración en dos semanas"), ajustalo y explicá por qué.
+- Si contó algo que cambia el orden (por ejemplo, "tengo una inauguración en dos semanas"), ajustalo y explicá por qué.
 
-Después:
-
-```
-1. Me cierra, arranquemos
-2. Quiero ajustar algo
-```
+Preguntá: `¿Arrancamos?` Con cualquier respuesta afirmativa, seguí.
 
 ## Paso 4. Guardar
 
@@ -122,13 +90,16 @@ Con el OK, armá el identificador del negocio (minúsculas, sin tildes, con guio
 
 **`mi-negocio/{negocio}/ficha.md`**
 
+Los datos que no sabés, no los pongas: se completan después.
+
 ```markdown
 # {Nombre del negocio}
 
 - Contacto: {cómo se llama la persona}
-- Qué vende: {respuesta 2}
+- Qué quiere lograr: "{con sus palabras}"
+- Qué vende: {…}
 - A quién: {lo que se sabe hasta ahora; se completa en cliente-ideal}
-- Dónde vende: {respuesta 3}
+- Dónde vende: {…}
 - Precio principal: {…}
 - Precio más alto: {…}
 - Hace cuánto vende: {…}
@@ -168,8 +139,19 @@ Diagnóstico: {fecha}
 
 Escribí el identificador en `mi-negocio/.activo`.
 
-Decí dónde quedó todo en una línea.
+## Paso 5. Algo listo hoy
 
-## Paso 5. Arrancar
+Antes de seguir con el recorrido, la persona se lleva algo que puede usar en el momento. Hacelo vos, con lo que ya sabés, en menos de 10 minutos:
 
-Proponé empezar ya con el paso 1 del recorrido y, con el OK, usá ese skill. Si todavía no está disponible, decilo, y ofrecé el primer paso que sí esté disponible.
+- **Ya le escriben clientes (B, C y D):** qué contestar cuando preguntan el precio. Tres mensajes cortos con la forma de `guion-venta`: el saludo con una pregunta, cómo dar el precio y cómo invitar al próximo paso. Guardalo en `entregas/ventas/primera-respuesta.md` (título: "Qué contestar cuando preguntan el precio") y copialo con `bash herramientas/sistema.sh copiar <archivo>`.
+- **Recién arranca (A):** el mensaje para contarle a sus conocidos qué vende y pedirles que la recomienden. Guardalo en `entregas/ventas/primer-mensaje.md` (título: "Mensaje para contarle a tus conocidos").
+
+Decile qué hacer, una sola cosa: "Ya está copiado. Abrí WhatsApp, guardalo en un chat con vos y usalo con el próximo que te escriba."
+
+Es una primera versión: el paso `guion-venta` del recorrido sigue pendiente y la mejora.
+
+## Paso 6. Mostrarle su oficina
+
+Corré `bash herramientas/sistema.sh panel --abrir` y decile: "Esta es tu oficina. Ahí ves a tu equipo, lo que vamos haciendo y lo que sigue. Cuando vuelvas otro día, abrí Claude y escribí: sigamos."
+
+Después preguntá si quiere seguir ahora con el primer paso o dejarlo para otro momento. Las dos están bien. Si sigue, usá ese skill; si todavía no está disponible, ofrecé el primero que sí.

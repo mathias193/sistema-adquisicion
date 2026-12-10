@@ -85,7 +85,7 @@ Mostrale los ganchos de todos (no los guiones enteros) y preguntá:
 ```
 
 Con la aprobación:
-1. Copiá los guiones al portapapeles (`LANG=en_US.UTF-8 pbcopy`) para pegar en BIGVU, o generá un archivo de texto por guion si los quiere de a uno.
+1. Copiá los guiones al portapapeles (`bash herramientas/sistema.sh copiar <archivo>`) para pegar en BIGVU, o generá un archivo de texto por guion si los quiere de a uno.
 2. Si es la primera vez, dale las indicaciones de grabación de `CLAUDE.md` (teleprompter y nada más) y cómo pegar el texto en BIGVU: abrir la app, Nuevo, Teleprompter, pegar el guion, ajustar la velocidad a una lenta, grabar.
 3. Decile: "Cuando los grabes, pasámelos tal como salieron y te los edito." Anotá en `recorrido.md` la tanda como "esperando grabación".
 

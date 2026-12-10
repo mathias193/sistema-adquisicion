@@ -9,7 +9,7 @@ Un anuncio de negocio no compite por me gusta: tiene que hacer que el cliente id
 
 ## 0. Contexto
 
-Leé `cliente-ideal.md` (tipos de cliente, frases, objeciones, para quién no es), `oferta.md` (frase de la oferta, primer paso, precio), `meta-o-google.md` (canal y, si es Google, grupos de palabras), `estudio-mercado.md` (eje 5, anuncios del rubro; eje 7, reglas) y `ficha.md`.
+Leé `cliente-ideal.md` (tipos de cliente, frases, objeciones, para quién no es), `oferta.md` (frase de la oferta, primer paso, precio), `meta-o-google.md` (canal y, si es Google, grupos de palabras), `entregas/anuncios/ganadores.md` (lo que se repite en el rubro y las ideas para adaptar; si no existe y va por Meta, hacé antes `anuncios-ganadores`), `estudio-mercado.md` (eje 5, anuncios del rubro; eje 7, reglas) y `ficha.md`.
 
 ## 1. Meta: anuncios de video (los que mejor funcionan)
 
@@ -53,5 +53,5 @@ Mostrá la tabla resumen:
 ```
 
 Con la aprobación:
-- Video: copiá los guiones al portapapeles para BIGVU (`LANG=en_US.UTF-8 pbcopy`) y decile que te pase los videos crudos. Se editan con `editar-video` (en los anuncios, el texto en pantalla al cierre va como `cierre` y el llamado como `cta`). Anotá en `recorrido.md` "anuncios esperando grabación".
+- Video: copiá los guiones al portapapeles para BIGVU (`bash herramientas/sistema.sh copiar <archivo>`) y decile que te pase los videos crudos. Se editan con `editar-video` (en los anuncios, el texto en pantalla al cierre va como `cierre` y el llamado como `cta`). Anotá en `recorrido.md` "anuncios esperando grabación".
 - Imagen o Google: ya están listos para `campana-simple`.

@@ -1,6 +1,6 @@
 """Arma los cortes de un video a partir de las frases elegidas.
 
-Uso:  herramientas/.venv/bin/python herramientas/video/armar.py <carpeta-del-video>
+Uso:  bash herramientas/sistema.sh armar <carpeta-del-video>
 
 Lee <carpeta>/edicion.json (lo escribe Claude) y <carpeta>/trabajo/palabras.json (lo deja preparar.py).
 Cada corte se hace en el punto más silencioso alrededor de la frase, sin pisar la palabra vecina,

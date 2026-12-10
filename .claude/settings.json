@@ -7,6 +7,15 @@
           { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/herramientas/actualizar.sh\"", "timeout": 30 }
         ]
       }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/herramientas/sistema.sh\" estado >/dev/null 2>&1 || true", "timeout": 10 }] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Skill", "hooks": [{ "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/herramientas/sistema.sh\" estado >/dev/null 2>&1 || true", "timeout": 10 }] }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/herramientas/sistema.sh\" estado >/dev/null 2>&1 || true", "timeout": 20 }] }
     ]
   }
 }

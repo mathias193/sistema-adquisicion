@@ -89,7 +89,7 @@ Proponé 2 versiones de biografía y que elija. Mostrale "Lo urgente", la biogra
 - Las destacadas necesitan historias publicadas: armá las portadas y las historias con `historias` y dejalas para cuando estén.
 - Pasar a cuenta profesional: Configuración, Tipo de cuenta, Cambiar a profesional, elegir Empresa y la categoría. Con su OK.
 
-**Opción 2:** la lista paso a paso, corta, en el orden en que se hace en el celular, y la biografía lista para copiar (copiala al portapapeles con `LANG=en_US.UTF-8 pbcopy`).
+**Opción 2:** la lista paso a paso, corta, en el orden en que se hace en el celular, y la biografía lista para copiar (copiala al portapapeles con `bash herramientas/sistema.sh copiar <archivo>`).
 
 **Si no tiene la cuenta:** la crea ella en el celular (pide el correo o teléfono y la contraseña); vos le decís qué poner en cada campo. Después seguís con el paso 4.
 

@@ -20,7 +20,7 @@ git merge -q --ff-only origin/main 2>/dev/null || git reset -q --hard origin/mai
 
 echo "SISTEMA ACTUALIZADO. Contale a la persona en una sola línea, al principio, qué hay de nuevo (de NOVEDADES.md, solo lo último):"
 awk '/^## /{n++} n==1' NOVEDADES.md 2>/dev/null | head -12
-if git diff --name-only "$antes" "$nuevo" | grep -q -E "motor-video/package(-lock)?\.json|instalar-video\.sh"; then
-  echo "El editor de video cambió: si la persona ya lo tenía instalado, antes de editar el próximo video corré herramientas/instalar-video.sh (con su OK)."
+if git diff --name-only "$antes" "$nuevo" | grep -q -E "motor-video/package(-lock)?\.json|sistema\.py"; then
+  echo "El editor de video cambió: si la persona ya lo tenía instalado, antes de editar el próximo video corré `bash herramientas/sistema.sh revisar` y, si falta algo, usá preparar-equipo."
 fi
 exit 0

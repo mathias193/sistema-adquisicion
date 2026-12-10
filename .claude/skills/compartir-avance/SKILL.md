@@ -46,7 +46,7 @@ Si la persona no quiere, no insistas en ese punto. Anotalo en `recorrido.md` y s
    4. Ahora no
    ```
 2. Guardala en `mi-negocio/{negocio}/entregas/comunidad/{fecha}-{punto}.md`.
-3. Opción 1: copiala al portapapeles con `LANG=en_US.UTF-8 pbcopy < archivo` (sin eso se rompen las tildes), verificá con `pbpaste | grep` una palabra con tilde, y abrí la comunidad con `open <link>`. Decile: "Ya está copiada. Tocá Escribir algo, pegala y publicala. Si hay un archivo para adjuntar, está en {ruta}."
+3. Opción 1: copiala al portapapeles con `bash herramientas/sistema.sh copiar <archivo>` y abrí la comunidad con `bash herramientas/sistema.sh abrir <link>`. Decile: "Ya está copiada. Tocá Escribir algo, pegala y publicala. Si hay un archivo para adjuntar, está en {ruta}."
 4. Opción 2: con Claude in Chrome, abrís la comunidad, escribís la publicación, adjuntás el archivo si hay, y **antes de tocar Publicar** le mostrás cómo quedó y esperás su "sí". Si no inició sesión en Skool, que lo haga ella.
 5. Anotá en `recorrido.md`: "Compartido en la comunidad: {fecha}, {punto}".
 

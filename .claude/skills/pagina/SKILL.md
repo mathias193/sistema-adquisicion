@@ -49,7 +49,7 @@ Carpeta: `mi-negocio/{negocio}/entregas/pagina/sitio/`. Un solo `index.html` con
 - Título y descripción para Google (`<title>`, `<meta name="description">`), imagen para cuando se comparte el link (`og:image`), ícono, idioma `es`.
 - Nada de formularios largos: el contacto es WhatsApp.
 
-Mirala antes de mostrarla: abrila en el navegador (o con Claude in Chrome en tamaño de celular) y revisá que todo se lea y que el botón funcione. Después: `open index.html` para que la vea ella.
+Mirala antes de mostrarla: abrila en el navegador (o con Claude in Chrome en tamaño de celular) y revisá que todo se lea y que el botón funcione. Después: `bash herramientas/sistema.sh abrir <archivo>` para que la vea ella.
 
 ```
 1. Aprobar y publicar
@@ -59,7 +59,7 @@ Mirala antes de mostrarla: abrila en el navegador (o con Claude in Chrome en tam
 ## 3. Publicar en Vercel
 
 Vercel es un servicio que publica páginas gratis. La primera vez:
-1. Revisá que esté Node (`bash herramientas/revisar-equipo.sh`); si falta, `preparar-equipo`.
+1. Revisá que esté Node (`bash herramientas/sistema.sh revisar`); si falta, `preparar-equipo`.
 2. Que la persona tenga cuenta en Vercel: si no, `npx vercel login` abre el navegador y la crea o inicia sesión ella (con Google, GitHub o correo). Plan gratis (Hobby).
 3. Publicá desde la carpeta del sitio: `npx vercel deploy --prod --yes` (la primera vez crea el proyecto con el nombre del negocio). Te devuelve un link `.vercel.app`: la página ya está en el aire.
 

@@ -1,6 +1,6 @@
 """Prepara los videos crudos de un proyecto de edición.
 
-Uso:  herramientas/.venv/bin/python herramientas/video/preparar.py <carpeta-del-video> [--modelo large-v3-turbo] [--idioma es]
+Uso:  bash herramientas/sistema.sh preparar <carpeta-del-video> [--modelo large-v3-turbo] [--idioma es]
 
 En <carpeta-del-video>/material/ están los videos tal como los grabó la persona (uno o varios: tomas).
 Deja en <carpeta-del-video>/trabajo/:
@@ -18,7 +18,7 @@ VIDEO_EXT = {".mp4", ".mov", ".m4v", ".mkv", ".webm"}
 
 
 def run(cmd):
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode != 0:
         sys.exit(f"Falló: {' '.join(cmd[:4])}...\n{r.stderr[-1500:]}")
     return r.stdout
@@ -52,7 +52,12 @@ def cara(video, dur):
         import cv2
     except ImportError:
         return None
-    cas = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    cas = cv2.CascadeClassifier()
+    # Se lee desde memoria: en Windows falla si el nombre de usuario tiene tildes
+    xml = (Path(cv2.data.haarcascades) / "haarcascade_frontalface_default.xml").read_text(encoding="utf-8")
+    fs = cv2.FileStorage(xml, cv2.FILE_STORAGE_READ | cv2.FILE_STORAGE_MEMORY)
+    if not cas.read(fs.getFirstTopLevelNode()) or cas.empty():
+        return None
     cap = cv2.VideoCapture(str(video))
     xs, ys, hs = [], [], []
     for i in range(24):

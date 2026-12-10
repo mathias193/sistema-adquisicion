@@ -9,9 +9,7 @@ La persona no tiene que saber qué es cada programa. Vos revisás, le decís en 
 
 ## Paso 1. Revisar
 
-En Mac, corré `bash herramientas/revisar-equipo.sh`. Te devuelve una línea por cosa: `OK` o `FALTA` con para qué sirve.
-
-Si la línea `SISTEMA` dice que no es Mac, es Windows: seguí la sección "Windows" de abajo.
+Corré `bash herramientas/sistema.sh revisar`. Anda igual en Mac y en Windows. Te devuelve una línea por cosa: `OK` o `FALTA` con para qué sirve.
 
 Si todo está `OK`, decilo en una línea y volvé a lo que se estaba haciendo.
 
@@ -35,7 +33,7 @@ Si el espacio libre (línea `ESPACIO`) es menor a 5 GB, avisalo antes.
 
 ## Paso 3. Instalar
 
-### Si falta Homebrew
+### Si falta Homebrew (solo Mac)
 
 Homebrew es el instalador de programas de Mac y pide la contraseña de la computadora, así que lo corre la persona. Guiala así:
 
@@ -51,31 +49,22 @@ Si te pega las líneas de "Next steps", corré vos los comandos `echo ... >> ~/.
 
 Avisá: `Instalando lo necesario para editar video. Tarda entre 5 y 10 minutos.`
 
-Corré `bash herramientas/instalar-video.sh` (en segundo plano si tu herramienta lo permite, con un tiempo máximo amplio). Instala ffmpeg, Node y Python si faltan, el transcriptor en `herramientas/.venv` y el motor de edición en `herramientas/motor-video`.
+Corré `bash herramientas/sistema.sh instalar` (en segundo plano si tu herramienta lo permite, con un tiempo máximo amplio). Instala ffmpeg y Node si faltan, el transcriptor en `herramientas/.venv` y el motor de edición en `herramientas/motor-video`.
 
-Al terminar, corré de nuevo `bash herramientas/revisar-equipo.sh` y confirmá que todo dice `OK`.
+Al terminar, corré de nuevo `bash herramientas/sistema.sh revisar` y confirmá que todo dice `OK`.
 
-Si algo falla, leé el error, arreglalo vos si podés (por ejemplo, volver a correr un paso, actualizar Homebrew con `brew update`) y probá de nuevo. Solo si de verdad necesitás algo de la persona, pedíselo en una línea.
+Si algo falla, leé el error, arreglalo vos si podés (por ejemplo, volver a correr un paso) y probá de nuevo. Solo si de verdad necesitás algo de la persona, pedíselo en una línea.
 
 ## Windows
 
-Mismos programas, instalados con `winget` desde PowerShell:
+- Si dice `FALTA python` o `FALTA winget`, que vuelva a pegar la línea de instalación del sistema en PowerShell: instala los programas de base. `winget` se actualiza en Microsoft Store, con el nombre "Instalador de aplicación".
+- Si Windows muestra un cartel pidiendo permiso, que toque "Sí".
+- Si un programa recién instalado no aparece, que cierre Claude del todo, lo abra de nuevo y escriba "sigamos".
+- Si el transcriptor falla con un error de DLL, falta un componente de Microsoft: `winget install --id Microsoft.VCRedist.2015+.x64 -e --accept-package-agreements --accept-source-agreements`.
 
-```
-winget install --id Gyan.FFmpeg -e
-winget install --id OpenJS.NodeJS.LTS -e
-winget install --id Python.Python.3.12 -e
-```
+## Mac sin Python
 
-Después:
-
-```
-py -3.12 -m venv herramientas\.venv
-herramientas\.venv\Scripts\python -m pip install "faster-whisper>=1.0.3" numpy
-cd herramientas\motor-video && npm install
-```
-
-Si `winget` pide confirmar algo en pantalla, guiá a la persona para que toque "Sí". Después de instalar, hay que cerrar y abrir la terminal para que tome los programas nuevos.
+Si dice `FALTA python`, corré `xcode-select --install`. Se abre una ventana: que toque "Instalar" y te avise cuando termine.
 
 ## Al terminar
 

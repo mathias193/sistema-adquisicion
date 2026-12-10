@@ -30,7 +30,7 @@ Lo que la persona tiene que grabar o fotografiar, decíselo concreto: "Una foto 
 
 ## 2. Historias de texto
 
-Las que son solo texto (preguntas largas, objeciones, oferta) las generás como imágenes con el mismo motor de los carruseles, en formato historia. Carpeta `mi-negocio/{negocio}/entregas/contenido/historias/{fecha}/`, `pieza.json` con `"formato": "historia"` y una lámina por historia (tipos: texto, lista, dato, cita, comparacion, cierre, foto). Generá con `bash herramientas/imagenes/render.sh <carpeta>` y revisá las imágenes.
+Las que son solo texto (preguntas largas, objeciones, oferta) las generás como imágenes con el mismo motor de los carruseles, en formato historia. Carpeta `mi-negocio/{negocio}/entregas/contenido/historias/{fecha}/`, `pieza.json` con `"formato": "historia"` y una lámina por historia (tipos: texto, lista, dato, cita, comparacion, cierre, foto). Generá con `bash herramientas/sistema.sh imagenes <carpeta>` y revisá las imágenes.
 
 Las encuestas, preguntas y enlaces no van en la imagen: se agregan con los stickers de Instagram al subirla. En el plan, decí cuál va en cada historia y dónde ubicarlo: en el tercio de abajo, que la imagen deja libre a propósito (el texto va arriba).
 

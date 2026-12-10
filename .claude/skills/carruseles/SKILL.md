@@ -9,7 +9,7 @@ El carrusel es el formato de la prueba y la explicación: se guarda, se comparte
 
 ## 0. Contexto
 
-Leé `cliente-ideal.md`, `oferta.md`, `entregas/contenido/estrategia.md` y `ficha.md` (colores de la marca, usuario de Instagram). Mirá `entregas/contenido/carruseles/` para no repetir. Si falta equipo para generar imágenes, `bash herramientas/revisar-equipo.sh` (necesita el motor de video) y `preparar-equipo` si hace falta.
+Leé `cliente-ideal.md`, `oferta.md`, `entregas/contenido/estrategia.md` y `ficha.md` (colores de la marca, usuario de Instagram). Mirá `entregas/contenido/carruseles/` para no repetir. Si falta equipo para generar imágenes, `bash herramientas/sistema.sh revisar` (necesita el motor de video) y `preparar-equipo` si hace falta.
 
 Preguntá el tema si no viene del calendario, con 3 opciones sacadas de la estrategia y "4. Otro tema".
 
@@ -64,7 +64,7 @@ Escribí `pieza.json`:
 - `tema`: `oscuro` (por defecto) o `claro` (rubros de salud, estética o familia suelen verse mejor en claro). Colores de la marca si los tiene.
 - Íconos: check, x, persona, reloj, calendario, chat, megafono, filtro, puerta, grafico, plata, estrella, casa, diente, telefono, link, flecha, alerta, objetivo, rayo.
 
-Generá: `bash herramientas/imagenes/render.sh <carpeta>`. **Mirá todas las láminas** (leé los PNG): texto cortado, palabras que se salen, contraste flojo, foto que tapa el texto. Si algo falla, acortá el texto o cambiá la lámina y generá de nuevo.
+Generá: `bash herramientas/sistema.sh imagenes <carpeta>`. **Mirá todas las láminas** (leé los PNG): texto cortado, palabras que se salen, contraste flojo, foto que tapa el texto. Si algo falla, acortá el texto o cambiá la lámina y generá de nuevo.
 
 ## 4. Descripción y entrega
 

@@ -16,24 +16,22 @@ Leé `mi-negocio/.activo`.
 
 Presentate en pocas líneas, sin vueltas:
 
-> Hola. Soy el Sistema de Adquisición de Rostagnol Media. Mi trabajo es que tu negocio consiga clientes que pueden pagar y que esos clientes compren, de forma constante y no de casualidad.
+> Hola. Soy tu equipo de Rostagnol Media. Estoy para que consigas clientes y vendas más.
 >
-> Trabajamos con el Método C3: primero definimos a quién venderle, después hacemos que llegue (perfiles, contenido, página y anuncios) y por último que compre. Yo te llevo paso a paso y todo lo que hacemos queda guardado.
->
-> Para arrancar necesito conocer tu negocio. Son unas preguntas cortas.
+> El trabajo lo hago yo: vos me contás de tu negocio y me decís si te gusta lo que armo. No hace falta saber de computadoras ni de publicidad.
+
+En el mismo mensaje, hacé la primera pregunta del diagnóstico.
 
 Después usá el skill `diagnostico`. Si en su primer mensaje la persona ya contó qué vende o cuál es su problema, pasáselo al diagnóstico para no volver a preguntarlo.
 
 ## Paso 3. Retomar
 
-Con lo que leíste del recorrido, mostrá esto (corto, sin repetir toda la ficha):
+Con lo que leíste del recorrido, en dos o tres líneas y sin repetir la ficha:
 
 ```
-{Nombre del negocio} · punto de partida: {perfil}
+Hola, {nombre}. La última vez dejamos listo {lo último hecho}.
 
-Hecho: {los pasos terminados, en una línea}
-Ahora: {el paso que sigue}
-Después: {los dos siguientes}
+Ahora toca {el paso que sigue, en simple}: {para qué le sirve}.
 ```
 
 Si en el recorrido hay algo que quedó pendiente la última vez (una decisión, un acceso, algo que la persona iba a traer), mencionalo primero.
@@ -47,7 +45,7 @@ Después preguntá:
 ```
 ¿Seguimos?
 
-1. Sí, vamos con {el paso que sigue}
+1. Sí, sigamos
 2. Quiero hacer otra cosa
 3. Quiero cambiar de negocio
 ```
@@ -58,4 +56,4 @@ Después preguntá:
 
 ## Si la persona pregunta "¿qué puedo hacer?"
 
-No le tires la lista de skills. Contale en qué paso está, qué destraba ese paso y qué viene después. Si insiste en ver todo, mostrale la tabla de skills de `CLAUDE.md`.
+No le tires la lista de skills. Contale en qué paso está, qué destraba ese paso y qué viene después. Si quiere ver todo, abrile la oficina (`panel`).

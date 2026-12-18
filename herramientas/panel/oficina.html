@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mi oficina</title>
+<title>Mi oficina · Socio C3</title>
 <style>
 :root{--tinta:#0E1B33;--gris:#4C5A73;--linea:#D9E0EB;--fondo:#EEF2F8;--azul:#1464D8;--cliente:#B86E00;--captacion:#1464D8;--conversion:#0B7A4B}
 *{box-sizing:border-box}
@@ -88,6 +88,9 @@ dl.ficha{margin:0}
 .otros{margin:0 0 50px;color:var(--gris)}
 .otros a{margin-left:12px;color:var(--azul);font-weight:600}
 a{color:var(--azul)}
+.mala{background:#FFF4DC;border-radius:14px;padding:14px 18px;margin:0 0 16px;font-weight:600}
+#semana table{width:100%}
+#semana tr.hoy td{background:#FFF4DC;font-weight:600}
 @media(max-width:800px){.arriba.dos{grid-template-columns:1fr}.ficha div{grid-template-columns:1fr;gap:0}h1{font-size:30px}.hoja{padding:22px 20px}ol.camino li{grid-template-columns:48px 1fr}ol.camino em{grid-column:2;text-align:left}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -98,6 +101,7 @@ a{color:var(--azul)}
   <div class="arriba" id="arriba"></div>
   <div class="tabs" role="tablist">
     <button role="tab" data-t="oficina">La oficina</button>
+    <button role="tab" data-t="semana">Mi semana</button>
     <button role="tab" data-t="camino">Mi camino</button>
     <button role="tab" data-t="entregas">Lo que hicimos</button>
     <button role="tab" data-t="ficha">Mi negocio</button>
@@ -107,6 +111,7 @@ a{color:var(--azul)}
     <div class="marco" id="marco"></div>
     <div id="detalle" hidden aria-live="polite"></div>
   </div>
+  <div class="hoja" id="semana" role="tabpanel" hidden>{{SEMANA}}</div>
   <div class="hoja" id="camino" role="tabpanel" hidden></div>
   <div class="hoja" id="entregas" role="tabpanel" hidden>{{ENTREGAS}}</div>
   <div class="hoja" id="ficha" role="tabpanel" hidden>{{FICHA}}</div>

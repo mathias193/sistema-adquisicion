@@ -1,6 +1,6 @@
 ---
 name: estrategia-contenido
-description: Arma la estrategia de contenido orgánico del negocio, alineada con su cliente ideal y su oferta: posicionamiento en una frase, las ideas que repite siempre, pilares con su peso, ejemplos que atraen al cliente correcto, qué no publicar, tono, un solo llamado a la acción que filtra, formatos y frecuencia por red (Instagram principal; TikTok, Facebook y YouTube), el filtro antes de publicar y las primeras 12 ideas. Usar cuando el recorrido llega a estrategia de contenido, o cuando la persona diga "no sé qué publicar", "publico y no me compran", "quiero una estrategia para redes".
+description: Arma la estrategia de contenido orgánico del negocio, alineada con su cliente ideal y su oferta y con el método RETINA del curso (seis tipos de contenido; cada pieza dice para qué es y qué letras lleva): posicionamiento en una frase, las ideas que repite siempre, pilares con su peso, ejemplos que atraen al cliente correcto, qué no publicar, tono, un solo llamado a la acción que filtra, formatos y frecuencia por red (Instagram principal; TikTok, Facebook y YouTube), el filtro antes de publicar y las primeras 12 ideas. Usar cuando el recorrido llega a estrategia de contenido, o cuando la persona diga "no sé qué publicar", "publico y no me compran", "quiero una estrategia para redes".
 ---
 
 # Estrategia de contenido
@@ -9,9 +9,36 @@ El contenido no es para juntar seguidores ni me gusta. Es para que el cliente id
 
 **El canje que hay que aceptar desde el principio:** menos me gusta, más consultas buenas. El contenido que más me gusta junta (motivación, memes, temas para todos) es el que atrae a quien no compra.
 
+**Perfil y contenido van juntos.** La meta es que el que entra al perfil entienda rápido qué hace el negocio y a quién ayuda. Primero el perfil (nombre, foto, descripción, destacadas), después el contenido: si el perfil no está armado, se hace antes con `perfiles`.
+
+## El método RETINA
+
+Seis tipos de contenido, cada uno con un para qué. Se usan todos: ni solo contenido que gusta ni solo "tengo esto, comprame".
+
+Los ejemplos son del curso (el negocio de Mathías): adaptalos siempre al rubro de la persona, nunca los copies.
+
+| Letra | Para qué sirve | Ejemplo |
+|---|---|---|
+| **R** Relacionamiento | Conectar con el cliente ideal desde su realidad, no desde la teoría. Trae gente nueva, se comparte y se mira | Reel: "Hay negocios que desde afuera parecen estar bien, pero la dueña hace cuentas todos los días" |
+| **E** Enganche (que se reconozca y lo guarde) | Que se reconozca al instante y lo guarde | Carrusel: "12 síntomas de que tu Instagram entretiene pero no vende" |
+| **T** Transformación | Llevarlo del punto A (el problema) al punto B. Enseña y muestra que lo podés resolver | Carrusel: "El mapa simple para dejar de publicar por publicar" |
+| **I** Interacción | Que comente y te escriba por privado. Abre la charla uno a uno sin parecer venta insistente | Reel que invita a comentar: "Comentá REVISAR y te digo qué puede estar frenando tus ventas" |
+| **N** Niveles de conciencia | Mover al que piensa "necesito X" a entender tu solución | Reel: "Si contrataste a alguien para las redes y no vendés más, probablemente el problema fue este" |
+| **A** Autoridad | Mostrar que sabés y que tenés un método | Carrusel: "La fórmula que usamos para detectar por qué un negocio no vende" |
+
+**Una publicación puede llevar varias letras.** No es un contenido por letra: un reel puede conectar (R) y a la vez invitar a escribir (I). Lo que importa es que en el mes estén todas.
+
+**Cada vez que propongas un contenido,** decí en una línea para qué es y qué letras lleva. Cada letra va con lo que significa, en palabras simples. Ej: `Para qué: que la dueña de un local se sienta entendida y te escriba. Letras: R (que se sienta entendida) + I (que te escriba).`
+
+**Mezclá reels y carruseles:** hay gente que mira más video y gente que lee más. Lo que se armó como reel se puede pasar a carrusel y al revés, y así se duplican las ideas.
+
+**Cómo se mide:** no por los me gusta, sino por cuántos contactos de clientes posibles llegan y cuántos compran. Si empieza a llegar cualquier persona, el problema está en el cliente ideal (`cliente-ideal`), no en el contenido.
+
 ## 0. Contexto
 
-Leé `ficha.md`, `cliente-ideal.md`, `oferta.md`, `estudio-mercado.md` (ejes 4 y 6) y la auditoría de `entregas/perfiles/`. Sin cliente ideal y oferta no se arma: si faltan, primero esos.
+Leé `ficha.md`, `cliente-ideal.md`, `oferta.md`, `estudio-mercado.md` (ejes 4 y 6) y la auditoría de `entregas/perfiles/`. Sin cliente ideal y oferta no se arma: si faltan, primero esos. Si el perfil todavía no está armado, primero `perfiles`.
+
+Antes de arrancar, en una línea: "Si querés ver cómo funciona, mirá esta clase: https://www.skool.com/cashflow-digital-mc3-3327/classroom/034577b1?md=d40492ea45d842b28805f114dc961f28". Pasale la misma si después tiene dudas sobre qué tipo de contenido hacer.
 
 Preguntá solo esto (una por mensaje):
 1. "¿Cuánto tiempo por semana le podés dedicar a grabar o a sacar fotos?" (1. Una hora / 2. Dos o tres horas / 3. Más)
@@ -45,7 +72,7 @@ Ajustá los pesos al punto de partida: el que arranca y no tiene casos sube "el 
 
 **Tono.** Del cliente ideal (cómo hablarle) y de cómo es la persona. Sin signos de exclamación, sin rayas largas, sin muletillas de IA ("te entiendo", "es normal", "lo bueno es que").
 
-**Un solo llamado a la acción, que filtra.** El mismo en todas las publicaciones, apuntado al primer paso de la oferta y diciendo para quién es. Ej: "Si tenés más de 40 y te faltan piezas, escribinos por WhatsApp y agendá tu evaluación." Nada de "seguime para más", "comentá INFO" ni "link en la bio" a secas.
+**Un llamado a la acción, que filtra.** Uno por publicación, apuntado al primer paso de la oferta y diciendo para quién es. Ej: "Si tenés más de 40 y te faltan piezas, escribinos por WhatsApp y agendá tu evaluación." En las de Interacción (I) el llamado puede ser comentar una palabra, siempre que diga para quién es y lleve a una charla por privado. Nada de "seguime para más", "comentá INFO" sin decir para quién, ni "link en la bio" a secas.
 
 **Formatos y frecuencia, según el tiempo que tiene:**
 
@@ -64,20 +91,21 @@ Grabar todo junto: un día por semana o cada dos semanas, varios reels seguidos 
 - **Facebook:** se publica igual que en Instagram desde Metricool o el Centro de cuentas. Suma en públicos de más de 40.
 - **YouTube:** los reels como Shorts. Si el cliente ideal busca en YouTube antes de comprar (tratamientos, reformas, servicios caros), un video largo por mes respondiendo la pregunta más buscada.
 
-**Filtro antes de publicar.** Toda publicación pasa estas 5 preguntas. Si una da "no", se corrige o no se publica:
+**Filtro antes de publicar.** Toda publicación pasa estas 6 preguntas. Si una da "no", se corrige o no se publica:
 1. ¿El cliente ideal se sentiría aludido?
 2. ¿Toca un solo pilar?
-3. ¿Tiene un dato, un caso o un ejemplo concreto?
-4. ¿El que no es el cliente se da cuenta de que no es para él?
-5. ¿Tiene un solo llamado a la acción, el que filtra?
+3. ¿Está claro para qué es y qué letras de RETINA lleva?
+4. ¿Tiene un dato, un caso o un ejemplo concreto?
+5. ¿El que no es el cliente se da cuenta de que no es para él?
+6. ¿Tiene un solo llamado a la acción, el que filtra?
 
-**12 ideas para arrancar.** 3 por pilar, cada una con título de trabajo, pilar, formato y la frase del cliente ideal u objeción de la que sale.
+**12 ideas para arrancar.** 3 por pilar, entre reels y carruseles, cada una con título de trabajo, pilar, formato, la frase del cliente ideal u objeción de la que sale, y la línea `Para qué: … Letras: …`. Entre las 12 están todas las letras de RETINA.
 
 ## 2. Entrega
 
-Guardá `mi-negocio/{negocio}/entregas/contenido/estrategia.md` con estas secciones: Posicionamiento, Ideas que repetimos, Pilares, Ejemplos sí y no, Qué no publicamos, Tono, Llamado a la acción, Formatos y frecuencia, Por red, Filtro antes de publicar, 12 ideas.
+Guardá `mi-negocio/{negocio}/entregas/contenido/estrategia.md` con estas secciones: Posicionamiento, Ideas que repetimos, RETINA (las seis letras con un ejemplo de este negocio para cada una), Pilares, Ejemplos sí y no, Qué no publicamos, Tono, Llamado a la acción, Formatos y frecuencia, Por red, Filtro antes de publicar, 12 ideas.
 
-Mostrale el posicionamiento, el llamado a la acción, la frecuencia y las 12 ideas en una lista corta:
+Mostrale en el chat solo lo esencial, en 10 renglones como máximo: el posicionamiento en una línea y las 3 primeras ideas, cada una con su "Para qué" y sus letras. Lo demás (las 12 ideas, la frecuencia, el llamado) queda en su oficina:
 ```
 1. Aprobar y guardar
 2. Quiero ajustar algo

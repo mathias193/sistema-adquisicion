@@ -17,28 +17,29 @@ Avisá: `Próximo paso: dejar tu ficha de Google lista, para que te encuentren e
 
 ## 1. Claude in Chrome
 
-Igual que en `conectar-meta`: si la extensión no está, ofrecé instalarla (2 minutos). Sin la extensión, guiala clic por clic, con el texto ya escrito para que copie y pegue.
+Igual que en `conectar-meta`: si la extensión no está, le abrís vos la página para sumarla (ella toca "Agregar a Chrome" e inicia sesión en Claude). Solo si no hay forma de usar Chrome, la guiás clic por clic, con el texto ya escrito y copiado al portapapeles.
 
 ## 2. ¿Ya existe?
 
-Buscá en Google Maps el nombre del negocio y su zona. Muchas veces la ficha existe porque la creó Google o un cliente, sin dueño.
+Buscá vos en Google Maps el nombre del negocio y su zona. Muchas veces la ficha existe porque la creó Google o un cliente, sin dueño. Contale en una línea qué encontraste. Solo si hay una ficha y no sabés si la maneja ella, preguntale:
 
 ```
-¿Qué encontramos?
+Encontré tu negocio en Google Maps. ¿Esa ficha la manejás vos?
 
-1. Hay una ficha y es tuya (la manejás vos)
-2. Hay una ficha pero nadie la maneja (dice "¿Es el propietario de esta empresa?")
-3. No hay ficha
+1. Sí, es mía
+2. No sé
 ```
 
-- **1:** que inicie sesión en business.google.com con esa cuenta y pasá al paso 4.
-- **2:** reclamala desde el botón de la ficha. Google pide verificar igual (paso 3).
-- **3:** se crea en el paso 3.
+Si no sabe, abrí business.google.com con su cuenta de Google: si la ficha aparece ahí, es suya.
+
+- **Es suya:** abrí business.google.com en su Chrome (si no tiene la sesión iniciada, decile solo "Escribí tu correo y tu contraseña de Google y avisame") y pasá al paso 4.
+- **Nadie la maneja** (dice "¿Es el propietario de esta empresa?"): la reclamás vos desde ese botón. Google pide verificar igual (paso 3).
+- **No hay ficha:** la creás vos en el paso 3.
 - **Si hay dos fichas del mismo negocio:** quedate con la que tenga más reseñas y pedí a Google unir o cerrar la otra desde "Sugerir una edición". Dos fichas se restan entre sí.
 
 ## 3. Crear y verificar
 
-Que inicie sesión en business.google.com con la cuenta de Google del negocio (la misma que va a usar para Google Ads, si va por Google). Vos completás:
+Abrí vos business.google.com con la cuenta de Google del negocio (la misma que va a usar para Google Ads, si va por Google). Si pide iniciar sesión, es lo único que hace ella. Con su "sí" para crear la ficha, vos completás:
 
 1. **Nombre:** el nombre real del negocio, igual que en el cartel y en Instagram. **Nunca le agregues palabras clave** ("Clínica Sonrisa | Implantes Dentales Palermo"): Google suspende fichas por eso y cuesta mucho recuperarlas.
 2. **Categoría principal:** la más exacta posible ("Clínica dental", no "Médico"). Es lo que más pesa para aparecer. Mirá qué categoría usan los 3 primeros de su rubro en Maps.
@@ -47,8 +48,8 @@ Que inicie sesión en business.google.com con la cuenta de Google del negocio (l
    - Si va a domicilio o atiende desde su casa: **sin dirección pública**, con zona de servicio (barrios o ciudades, hasta 20).
 4. **Teléfono y sitio web:** el número de WhatsApp del negocio y la página de `pagina` (si todavía no existe, el link `wa.me` con el mensaje armado).
 5. **Verificación:** Google elige el método. Explicale qué esperar:
-   - **Video** (lo más común): un video corto, sin cortes, mostrando el cartel o la calle, el lugar por dentro y algo que pruebe que es suyo (herramientas, la llave abriendo la puerta, un documento del negocio). Pasale esta lista antes de que grabe.
-   - **Código por mensaje o mail:** que lo escriba ella.
+   - **Video** (lo más común): un video corto, sin cortes, mostrando el cartel o la calle, el lugar por dentro y algo que pruebe que es suyo (herramientas, la llave abriendo la puerta, un documento del negocio). Grabarlo es lo único que hace ella: pasale esta lista antes. Google pide grabarlo desde el celular con el enlace o el código que muestra en pantalla; vos se lo dejás a mano y le decís exactamente dónde tocar.
+   - **Código por mensaje o mail:** vos llegás hasta la pantalla del código; ella lo escribe.
    - **Postal:** llega en unos días; cuando llegue, retomamos.
 
    Mientras Google revisa (puede tardar de unas horas a una semana), dejá todo lo del paso 4 cargado: se publica solo cuando aprueben.
@@ -77,13 +78,13 @@ Las reseñas son lo que hace que la elijan entre tres fichas. Dejá armado:
    ```
    {Nombre}, gracias por confiar en nosotros. ¿Me hacés un favor? Si te gustó cómo te atendimos, dejanos una reseña acá, son 30 segundos y nos ayuda muchísimo: {link}
    ```
-   Que lo guarde como respuesta rápida en WhatsApp Business (si ya hizo `guion-venta`, sumalo ahí).
+   Se lo copiás al portapapeles y le decís el único paso en el celular (si ya hizo `guion-venta`, sumalo ahí).
 3. **Meta:** pedírsela a sus últimos 20 clientes esta semana. Nunca reseñas falsas ni pagadas, ni ofrecer descuentos a cambio: Google las borra y puede bloquear la ficha.
 4. **Responder todas:** las buenas, con una línea que nombre el servicio; las malas, con calma, sin discutir, ofreciendo hablar por privado. Vos redactás las respuestas; se publican con su OK.
 
 ## 6. Publicaciones
 
-Una publicación por semana en la ficha mantiene el perfil activo. No hace falta crear nada nuevo: se reutiliza el contenido de `calendario` (un carrusel convertido en imagen, un reel, una novedad), con un botón a WhatsApp. Si usa Metricool, puede programarlas desde ahí junto con el resto.
+Una publicación por semana en la ficha mantiene el perfil activo. No hace falta crear nada nuevo: se reutiliza el contenido de `calendario` (un carrusel convertido en imagen, un reel, una novedad), con un botón a WhatsApp. Las cargás vos en la ficha desde su Chrome o, si usa Metricool, las programás desde ahí junto con el resto. Publicar, siempre con su "sí".
 
 ## 7. Si anuncia en Google
 

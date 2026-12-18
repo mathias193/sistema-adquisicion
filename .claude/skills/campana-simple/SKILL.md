@@ -7,6 +7,10 @@ description: Arma una campaña chica y bien hecha en Meta o en Google con los an
 
 Una campaña, bien armada, con poco presupuesto, para aprender qué funciona. Nada de diez campañas, públicos raros ni estructuras de agencia. **Se crea siempre en pausa:** la persona la revisa y decide cuándo se activa.
 
+En Meta, el curso enseña dos campañas: primero la de seguidores (`campana-seguidores`, que promociona publicaciones para sumar seguidores que son clientes posibles) y después esta, la de mensajes a WhatsApp. Antes de armarla, en una línea: "Si querés ver cómo se hace, mirá esta clase: https://www.skool.com/cashflow-digital-mc3-3327/classroom/034577b1?md=f2de0b00b38b4a479f90113b3dad30e2" (Cómo lanzar tu anuncio y elegir el objetivo de campaña).
+
+**Cómo trabajás:** la subís vos entera. Ella no entra al Administrador de anuncios ni a Google Ads: solo responde preguntas y dice que sí.
+
 ## 0. Antes de empezar
 
 Tiene que estar:
@@ -15,7 +19,7 @@ Tiene que estar:
 - La cuenta conectada (`conectar-meta` o `conectar-google`), con forma de pago.
 - Para Meta: el perfil armado (`perfiles`). Para Google: la página publicada con el clic en WhatsApp medido (`pagina`, `conectar-google`).
 
-Si falta algo, decí qué y hacelo primero.
+Si falta algo, decí qué y hacelo vos primero, con el skill que corresponde.
 
 Avisá: `Próximo paso: armar tu campaña y dejarla en pausa en tu cuenta. Tarda unos 10 minutos.`
 
@@ -37,7 +41,7 @@ Avisá: `Próximo paso: armar tu campaña y dejarla en pausa en tu cuenta. Tarda
 - [ ] Número de WhatsApp correcto en el conjunto.
 - [ ] Vista previa: tocar el botón y confirmar que abre el chat del número correcto con el mensaje armado.
 
-**Cómo subirla:** con las herramientas del conector de Meta: subir los videos o imágenes, crear campaña, conjunto y anuncios, **todo en pausa**. Lo que el conector no pueda configurar (mensaje armado, medios relacionados, mejoras automáticas), lo corregís en el Administrador de anuncios con Claude in Chrome, o le decís a ella exactamente qué tocar.
+**Cómo subirla:** con las herramientas del conector de Meta: subir los videos o imágenes, crear campaña, conjunto y anuncios, **todo en pausa**. Lo que el conector no pueda configurar (mensaje armado, medios relacionados, mejoras automáticas), lo corregís vos en el Administrador de anuncios con Claude in Chrome (si no está, le abrís la página para sumarlo, como en `conectar-meta`; si pide iniciar sesión, eso lo hace ella). Solo si no hay forma de usar Chrome, le decís exactamente qué tocar, una cosa por vez.
 
 ## 2. Google: campaña de búsqueda
 
@@ -51,7 +55,7 @@ Avisá: `Próximo paso: armar tu campaña y dejarla en pausa en tu cuenta. Tarda
 - **Un anuncio adaptable por grupo** (de `anuncios`), con URL final la página.
 - Recursos: llamada (si atiende por teléfono), ubicación (si tiene local), enlaces a secciones de la página.
 
-**Cómo subirla:** con las acciones de escritura de Windsor para Google Ads, todo en pausa. Lo que Windsor no pueda hacer, en la interfaz de Google Ads con Claude in Chrome, o con la guía para ella.
+**Cómo subirla:** con las acciones de escritura de Windsor para Google Ads, todo en pausa. Lo que Windsor no pueda hacer, lo hacés vos en Google Ads con Claude in Chrome. Solo si no hay forma de usar Chrome, la guiás, una cosa por vez.
 
 ## 3. Mostrar y activar
 
@@ -76,7 +80,7 @@ Antes de activarla, te recomiendo compartirla en la comunidad para que el equipo
 
 Guardá `mi-negocio/{negocio}/entregas/campanas/{fecha}-{canal}.md` con la estructura, los nombres, los ids y la fecha de activación. Anotá en `recorrido.md`.
 
-Decile qué esperar en simple: los primeros días Meta (o Google) está aprendiendo; no se toca nada por 5 a 7 días salvo que algo esté mal (anuncio rechazado, mensajes de otro país, botón que no abre WhatsApp). Fijá con ella el día de la `revision-semanal`. Siguiente paso: `guion-venta`, para que los que escriben compren.
+Decile qué esperar en simple: los primeros días Meta (o Google) está aprendiendo; no se toca nada por 5 a 7 días salvo que algo esté mal (anuncio rechazado, mensajes de otro país, botón que no abre WhatsApp). Fijá con ella el día de la `revision-semanal`. Siguiente paso: `venta` (si todavía no se hizo), para que los que escriben compren.
 
 ## Reglas
 - Nunca actives, subas presupuesto ni crees campañas activas sin su "sí".

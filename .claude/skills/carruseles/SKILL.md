@@ -1,6 +1,6 @@
 ---
 name: carruseles
-description: Escribe y diseña carruseles para Instagram (y Facebook) del negocio, alineados con su cliente ideal y su estrategia: el texto de cada lámina, el diseño con los colores de la marca, las imágenes listas para subir (PNG 1080x1350) y la descripción. Estilos: errores, comparación, caso con números, paso a paso, mito y verdad, objeción, reseñas. Usar cuando la persona pida "un carrusel", "un post de imágenes", "algo para publicar sin grabarme", o cuando el calendario lo marque.
+description: Escribe y diseña carruseles para Instagram (y Facebook) del negocio, alineados con su cliente ideal, su estrategia y el método RETINA (cada carrusel dice para qué es y qué letras lleva): el texto de cada lámina, el diseño con los colores de la marca, las imágenes listas para subir (PNG 1080x1350) y la descripción. Estilos: errores, comparación, caso con números, paso a paso, mito y verdad, objeción, reseñas. Usar cuando la persona pida "un carrusel", "un post de imágenes", "algo para publicar sin grabarme", o cuando el calendario lo marque.
 ---
 
 # Carruseles
@@ -11,7 +11,11 @@ El carrusel es el formato de la prueba y la explicación: se guarda, se comparte
 
 Leé `cliente-ideal.md`, `oferta.md`, `entregas/contenido/estrategia.md` y `ficha.md` (colores de la marca, usuario de Instagram). Mirá `entregas/contenido/carruseles/` para no repetir. Si falta equipo para generar imágenes, `bash herramientas/sistema.sh revisar` (necesita el motor de video) y `preparar-equipo` si hace falta.
 
-Preguntá el tema si no viene del calendario, con 3 opciones sacadas de la estrategia y "4. Otro tema".
+Preguntá el tema si no viene del calendario, con 3 opciones sacadas de la estrategia y "4. Otro tema". Cada opción con su línea `Para qué: … Letras: …`.
+
+Si es su primer carrusel o tiene dudas, en una línea: "Si querés ver cómo se hace, mirá esta clase: https://www.skool.com/cashflow-digital-mc3-3327/classroom/034577b1?md=2397d67176774ecbb652e0d2e03e961d".
+
+**El para qué, con RETINA** (ver `estrategia-contenido`). Antes de escribir, decidí para qué es y qué letras lleva. El carrusel suele servir para E (que se reconozca y lo guarde: "12 síntomas de que…"), T (llevarlo del problema a la solución: "El mapa simple para…") y A (mostrar método: "La fórmula que usamos para…"), pero puede llevar cualquiera y varias a la vez: no es un carrusel por letra. Si un reel anduvo bien, se puede pasar a carrusel, y al revés.
 
 ## 1. Estilos
 
@@ -33,7 +37,7 @@ Preguntá el tema si no viene del calendario, con 3 opciones sacadas de la estra
 - Sin signos de exclamación, sin rayas largas, sin "no es X, es Y", sin emojis en las láminas.
 - Números con fuente o del propio negocio. Casos y reseñas, solo reales.
 
-Mostrá el texto de todas las láminas (numeradas, en texto) y preguntá:
+Mostrá arriba la línea `Para qué: … Letras: …`, después el texto de todas las láminas (numeradas, en texto) y preguntá:
 ```
 1. Aprobar y generar las imágenes
 2. Quiero ajustar algo
@@ -68,11 +72,12 @@ Generá: `bash herramientas/sistema.sh imagenes <carpeta>`. **Mirá todas las l�
 
 ## 4. Descripción y entrega
 
-Descripción (va en la publicación): el gancho de otra forma en la primera línea, 2 a 4 líneas que suman (lo que no entró en las láminas), el llamado a la acción y 3 a 5 etiquetas del rubro y la zona. Guardala en `descripcion.txt`.
+Descripción (va en la publicación): el gancho de otra forma en la primera línea, 2 a 4 líneas que suman (lo que no entró en las láminas), el llamado a la acción y 3 a 5 etiquetas del rubro y la zona. Guardala en `descripcion.txt`. La línea `Para qué: … Letras: …` va aparte, en `para-que.txt` de la misma carpeta (no se publica).
 
 ```
-Listo: el carrusel quedó en {carpeta}/salida/ (8 imágenes).
+Listo: el carrusel está hecho (8 imágenes). Lo ves en tu oficina.
+Para qué: {en una línea}. Letras: {ej: E + A}.
 1. Aprobar
 2. Quiero ajustar algo
 ```
-Abrí la carpeta (`open`). Con la aprobación: anotá en `recorrido.md` y ofrecé programarlo (`calendario`, con Metricool si está conectado; publicar siempre con su "sí").
+Abrile las imágenes con `bash herramientas/sistema.sh abrir <carpeta de salida>`. Con la aprobación: anotá en `recorrido.md` y ofrecé programarlo (`calendario`, con Metricool si está conectado; publicar siempre con su "sí").

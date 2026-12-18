@@ -69,6 +69,7 @@ Si Metricool está conectado, ofrecé:
 3. No, lo subo yo
 ```
 - Publicar o programar en su nombre necesita su "sí": esta pregunta es ese "sí", y vale solo para lo que está en la lista.
+- En lo que ve ella (el calendario guardado y el chat), cada pieza se nombra por su título, nunca por el nombre del archivo.
 - Por cada publicación: red, fecha y hora, archivo, descripción (`descripcion.txt` o la del guion). Usá las herramientas del conector de Metricool para programar. Si el conector no puede subir un archivo de la computadora, abrí el planificador de Metricool con Claude in Chrome y subilo desde ahí, o decile exactamente qué arrastrar y dónde.
 - Al terminar, marcá cada una como "Programado" en el calendario.
 

@@ -20,6 +20,7 @@ SECCIONES = [("", "La estrategia"), ("entregas/perfiles", "Tus redes y Google"),
              ("entregas/pagina", "Tu página"), ("entregas/anuncios", "Tus anuncios"), ("entregas/campanas", "Tus campañas"),
              ("entregas/ventas", "Cómo vender"), ("entregas/revisiones", "Las revisiones"), ("entregas/comunidad", "La comunidad")]
 OCULTAR = {"trabajo", "material", "_cuadros", "img", "node_modules", "sitio"}
+OCULTAR_ARCHIVOS = {"para-que.txt", "descripcion.txt"}
 
 
 def inline(t):
@@ -107,7 +108,7 @@ def archivos(carpeta):
         return []
     res = []
     for p in sorted(carpeta.rglob("*")):
-        if not p.is_file() or any(x in OCULTAR for x in p.relative_to(carpeta).parts[:-1]) or p.name.startswith("."):
+        if not p.is_file() or any(x in OCULTAR for x in p.relative_to(carpeta).parts[:-1]) or p.name.startswith(".") or p.name in OCULTAR_ARCHIVOS or p.name.endswith("-teleprompter.txt") or (p.name.startswith("primera-respuesta-") and p.suffix == ".txt"):
             continue
         if p.suffix.lower() in {".md", ".txt"} | IMG | VID or p.name == "index.html":
             res.append(p)
@@ -138,7 +139,7 @@ def tarjeta(p):
 def entregas(base):
     out = []
     for sub, nombre in SECCIONES:
-        fs = archivos(base / sub) if sub else [p for p in sorted(base.glob("*.md")) if p.name not in ("ficha.md", "recorrido.md")]
+        fs = archivos(base / sub) if sub else [p for p in sorted(base.glob("*.md")) if p.name not in ("ficha.md", "recorrido.md", "semana.md")]
         if not fs:
             continue
         medios = [p for p in fs if p.suffix.lower() in IMG | VID]
@@ -160,6 +161,24 @@ def ficha_html(base):
     return f"<dl class='ficha'>{''.join(datos)}</dl><div class='md'>{md(chr(10).join(resto))}</div>"
 
 
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+
+
+def semana_html(base):
+    """semana.md: la rutina por días, el modo de la semana y el contenido. Marca el día de hoy."""
+    t = leer(base / "semana.md")
+    if not t:
+        return "<p class='vacio'>Todavía no armamos tu semana. Cuando lleguemos a ese paso, acá vas a ver qué te toca cada día.</p>"
+    import datetime
+    hoy = DIAS[datetime.date.today().weekday()]
+    mala = re.search(r"^Modo:\s*semana mala", t, re.M | re.I)
+    t = re.sub(r"^Modo:.*\n?", "", re.sub(r"^#\s+.+\n", "", t, count=1), flags=re.M)
+    cuerpo = md(t)
+    cuerpo = re.sub(r"<tr><td>(" + hoy + r")</td>", r"<tr class='hoy'><td>\1 (hoy)</td>", cuerpo, count=1, flags=re.I)
+    aviso = "<p class='mala'>Esta semana es una semana mala: quedó solo lo mínimo para que el sistema no se corte.</p>" if mala else ""
+    return aviso + f"<div class='md'>{cuerpo}</div>"
+
+
 def pagina(base, otros):
     plantilla = leer(AQUI / "oficina.html")
     if base:
@@ -168,16 +187,16 @@ def pagina(base, otros):
         nombre = ficha.split("\n")[0].lstrip("# ").strip() or base.name
         m = re.search(r"^- Contacto:\s*([^\s,(]+)", ficha, re.M)
         datos = {"negocio": nombre, "persona": m.group(1) if m else "", "punto": punto, "pasos": pasos, "toca": toca}
-        ent, fic = entregas(base), ficha_html(base)
+        ent, fic, sem = entregas(base), ficha_html(base), semana_html(base)
     else:
         datos = {"negocio": "", "persona": "", "punto": "", "pasos": [], "toca": []}
-        ent = fic = "<p class='vacio'>Todavía no hay nada acá. Abrí Claude y escribí <b>hola</b> para empezar.</p>"
+        ent = fic = sem = "<p class='vacio'>Todavía no hay nada acá. Abrí Claude y escribí <b>hola</b> para empezar.</p>"
     datos["agentes"], datos["agenteDe"] = AGENTES, AGENTE_DE
     enlaces = "".join(f"<a href='{quote(f)}'>{html.escape(n)}</a>" for f, n in otros)
     # "<" escapado: un texto del negocio nunca puede cerrar la etiqueta script
     js = json.dumps(datos, ensure_ascii=False).replace("<", "\\u003c")
-    partes = {"DATOS": js, "ENTREGAS": ent, "FICHA": fic, "OTROS": f"<nav class='otros'>Tus otros negocios: {enlaces}</nav>" if otros else ""}
-    return re.sub(r"\{\{(DATOS|ENTREGAS|FICHA|OTROS|VERSION)\}\}", lambda m: partes.get(m.group(1), m.group(0)), plantilla)
+    partes = {"DATOS": js, "ENTREGAS": ent, "FICHA": fic, "SEMANA": sem, "OTROS": f"<nav class='otros'>Tus otros negocios: {enlaces}</nav>" if otros else ""}
+    return re.sub(r"\{\{(DATOS|ENTREGAS|FICHA|SEMANA|OTROS|VERSION)\}\}", lambda m: partes.get(m.group(1), m.group(0)), plantilla)
 
 
 def main():

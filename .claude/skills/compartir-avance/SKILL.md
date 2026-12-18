@@ -40,16 +40,16 @@ Si la persona no quiere, no insistas en ese punto. Anotalo en `recorrido.md` y s
 
 1. Mostrás la publicación y preguntás:
    ```
-   1. Copiarla y abrir la comunidad (la pegás vos)
-   2. Publicarla yo desde tu navegador
+   1. Publicala vos desde mi navegador (recomendado)
+   2. Copiala y abrí la comunidad, la pego yo
    3. Ajustar algo
    4. Ahora no
    ```
 2. Guardala en `mi-negocio/{negocio}/entregas/comunidad/{fecha}-{punto}.md`.
-3. Opción 1: copiala al portapapeles con `bash herramientas/sistema.sh copiar <archivo>` y abrí la comunidad con `bash herramientas/sistema.sh abrir <link>`. Decile: "Ya está copiada. Tocá Escribir algo, pegala y publicala. Si hay un archivo para adjuntar, está en {ruta}."
-4. Opción 2: con Claude in Chrome, abrís la comunidad, escribís la publicación, adjuntás el archivo si hay, y **antes de tocar Publicar** le mostrás cómo quedó y esperás su "sí". Si no inició sesión en Skool, que lo haga ella.
+3. Opción 1: con Claude in Chrome (si no está, le abrís la página para sumarlo, como en `conectar-meta`), abrís la comunidad, escribís la publicación, adjuntás el archivo si hay, y **antes de tocar Publicar** le mostrás cómo quedó y esperás su "sí". Si no inició sesión en Skool, abrís vos la pantalla de entrada y le decís solo: "Escribí tu correo y tu contraseña de Skool y avisame."
+4. Opción 2: copiala al portapapeles con `bash herramientas/sistema.sh copiar <archivo>` y abrí la comunidad con `bash herramientas/sistema.sh abrir <link>`. Decile: "Ya está copiada. Tocá Escribir algo, pegala y publicala." Si hay un archivo para adjuntar, abrí vos la carpeta donde está (`bash herramientas/sistema.sh abrir <carpeta>`) y decile cuál es, sin mostrarle la ruta.
 5. Anotá en `recorrido.md`: "Compartido en la comunidad: {fecha}, {punto}".
 
 ## La comunidad
 
-Link: el que figura en `CLAUDE.md`, sección "La comunidad". Si la persona no tiene acceso o no encuentra la comunidad, decile que escriba al soporte de Rostagnol Media y seguí con su recorrido.
+Link: el que figura en `CLAUDE.md`, sección "La comunidad". Si la persona no tiene acceso o no encuentra la comunidad, le dejás escrito el mensaje para el soporte de Rostagnol Media (ella lo manda, o vos con su "sí") y seguí con su recorrido.

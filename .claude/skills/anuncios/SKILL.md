@@ -53,5 +53,5 @@ Mostrá la tabla resumen:
 ```
 
 Con la aprobación:
-- Video: copiá los guiones al portapapeles para BIGVU (`bash herramientas/sistema.sh copiar <archivo>`) y decile que te pase los videos crudos. Se editan con `editar-video` (en los anuncios, el texto en pantalla al cierre va como `cierre` y el llamado como `cta`). Anotá en `recorrido.md` "anuncios esperando grabación".
+- Video: guardá cada guion limpio en su propio archivo (solo el texto que se lee, sin títulos ni notas) y copiá de a uno al portapapeles para BIGVU (`bash herramientas/sistema.sh copiar <archivo>`). Grabar es lo único que hace ella. Para pasarte los videos, usá la forma de `editar-video` (AirDrop o Google Drive; por WhatsApp, solo mandado como documento, porque si no se ve mal). Su WhatsApp no lo abrís vos. Se editan con `editar-video` (en los anuncios, el texto en pantalla al cierre va como `cierre` y el llamado como `cta`). Anotá en `recorrido.md` "anuncios esperando grabación".
 - Imagen o Google: ya están listos para `campana-simple`.

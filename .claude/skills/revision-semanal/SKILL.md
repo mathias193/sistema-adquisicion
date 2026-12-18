@@ -1,6 +1,6 @@
 ---
 name: revision-semanal
-description: La revisión de cada semana del Triángulo C3. Junta los números (cuántos escribieron, cuánto se gastó, cuántos agendaron, cuántos compraron, costo por cliente), los compara con la semana anterior, dice en qué lado del triángulo está el problema (cliente, captación o conversión) y propone de 1 a 3 cambios concretos. Usar una vez por semana (el día fijado con la persona), cuando ella diga "revisemos la semana", "¿cómo vamos?", "¿funcionan los anuncios?", o cuando inicio detecta que pasaron 7 días desde la última revisión con una campaña activa.
+description: La revisión de cada semana del Triángulo C3, y una vez por mes la revisión del mes. Junta los números (cuántos escribieron, cuánto se gastó, cuántos agendaron, cuántos compraron, costo por cliente), los compara con la semana anterior, dice en qué lado del triángulo está el problema (cliente, captación o conversión) y propone de 1 a 3 cambios concretos. Usar una vez por semana (el día fijado con la persona), cuando ella diga "revisemos la semana", "¿cómo vamos?", "¿funcionan los anuncios?", o cuando inicio detecta que pasaron 7 días desde la última revisión con una campaña activa.
 ---
 
 # Revisión semanal
@@ -25,7 +25,7 @@ Para cerrar la semana necesito tres números (aproximados está bien):
 2. ¿Cuántas agendaron o pidieron presupuesto?
 3. ¿Cuántas compraron, y por cuánto en total?
 ```
-Si lleva un registro (planilla, CRM, etiquetas de WhatsApp Business), pedíselo o leelo. Si no, a partir de la segunda revisión ofrecé uno simple: `entregas/revisiones/registro.csv` (fecha, de dónde vino, color, agendó, compró, monto) que vos completás cuando ella te cuenta.
+Si lleva un registro (planilla, CRM, etiquetas de WhatsApp Business), pedíselo o leelo. Si no, a partir de la segunda revisión sugerile anotar cada contacto, explicando en dos líneas para qué sirve (saber cuánto cuesta cada cita y cada venta). Es una sugerencia, no una obligación: depende de su negocio. Si quiere, le das la planilla del curso ("Los cuatro números de tu sistema": copiá `herramientas/planilla-cuatro-numeros.xlsx` a `entregas/revisiones/` y abrísela con `bash herramientas/sistema.sh abrir <archivo>`), o uno más simple, `entregas/revisiones/registro.csv` (fecha, de dónde vino, agendó, compró, monto), que completás vos cuando ella te cuenta. Si no quiere, se trabaja con los números aproximados.
 
 **La tabla:**
 | Número | Esta semana | Semana anterior |
@@ -61,7 +61,17 @@ Una semana sola no alcanza para conclusiones grandes: en las primeras 2 semanas 
 
 Los cambios que tocan la cuenta (pausar, activar, cambiar presupuesto, publicar un anuncio nuevo) **se hacen con su "sí"**, uno por uno. Los que son del guion o del contenido, se actualizan los archivos y se le cuenta.
 
-Nunca: cambiar todo a la vez, duplicar campañas, subir el presupuesto si el costo por cliente no da, tocar una campaña que lleva menos de 5 días.
+Si `semana.md` dice `Modo: semana mala`, no se cambia nada: solo se mira. Nunca: cambiar todo a la vez, duplicar campañas, subir el presupuesto si el costo por cliente no da, tocar una campaña que lleva menos de 5 días.
+
+## La revisión del mes
+
+Una vez por mes (el primer día de revisar del mes, ver `semana.md`), además de la semana se mira el mes entero. Sirve para ajustar la dirección, no para empezar de cero. Clase, si pregunta: "Tu rutina semanal y mensual por bloques": https://www.skool.com/cashflow-digital-mc3-3327/classroom/034577b1?md=a4a2a2e9bad349a8bc2ca6864e5e72af
+
+- **Qué mensajes funcionaron mejor**, en el contenido y en los anuncios: qué publicación y qué anuncio trajeron más conversaciones, mejores costos y más ventas.
+- **El camino completo:** de los que escribieron, cuántos agendaron o pidieron presupuesto, y de esos cuántos compraron. Dónde se cae más gente.
+- **La plata:** cuánto se invirtió, costo por contacto, por cita y por venta, y cuánto entró. En la campaña de seguidores, el costo por seguidor de cada publicación.
+
+En el mes no se cambia todo, no se reinventa la oferta y no se suman redes nuevas: se elige el cuello de botella más grande y de 1 a 3 ajustes. Guardala en `entregas/revisiones/mes-{AAAA-MM}.md` con el mismo formato que la semanal (el del paso 4) y un título "Revisión del mes: {negocio} · {mes}". Si la persona quiere ver cómo sostener esto a largo plazo, la clase "Diagnóstico final": https://www.skool.com/cashflow-digital-mc3-3327/classroom/034577b1?md=2a779fa6ff0c4a28bbbc18eff7a5b5a1
 
 ## 4. Entrega
 

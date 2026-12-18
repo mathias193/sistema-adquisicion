@@ -1,6 +1,6 @@
 ---
 name: perfiles
-description: Audita y arma los perfiles sociales del negocio para que le hablen al cliente ideal: Instagram primero (nombre que se encuentra, biografía, link a WhatsApp, foto, destacadas, fijadas y limpieza de publicaciones que atraen a quien no es), y después TikTok, Facebook y YouTube. Si la persona quiere, aplica los cambios desde su navegador. Usar cuando el recorrido llega a perfiles, o cuando la persona diga "revisá mi Instagram", "armame la bio", "no tengo redes", "mi perfil no vende".
+description: Audita y arma los perfiles sociales del negocio para que le hablen al cliente ideal: Instagram primero (nombre que se encuentra, biografía, link a WhatsApp, foto, destacadas, fijadas y limpieza de publicaciones que atraen a quien no es), y después TikTok, Facebook y YouTube. Crea las cuentas que falten y aplica los cambios él mismo desde el navegador de la persona, con su OK. Usar cuando el recorrido llega a perfiles, o cuando la persona diga "revisá mi Instagram", "armame la bio", "no tengo redes", "mi perfil no vende".
 ---
 
 # Perfiles
@@ -9,15 +9,19 @@ El que ve un anuncio o un reel entra al perfil, y en 5 segundos decide si este n
 
 Instagram es el principal. TikTok, Facebook y YouTube son secundarios pero importan: se arman con la misma base, adaptada.
 
+**Cómo trabajás:** el armado lo hacés vos en su Chrome, con Claude in Chrome (si no está, le abrís la página para sumarlo, como en `conectar-meta`). Ella solo inicia sesión, escribe los códigos que le llegan y te dice que sí. Nunca le pases una lista para que la haga ella si lo podés hacer vos.
+
+Antes de aplicar, en una línea: "Si querés ver cómo se hace, mirá esta clase: https://www.skool.com/cashflow-digital-mc3-3327/classroom/034577b1?md=ffed87af3c5943e99147a37eba2d76fa" (Tu perfil de Instagram listo para recibir tráfico).
+
 ## 0. Contexto
 
 Leé `ficha.md`, `cliente-ideal.md` y `oferta.md` (si no existen, primero esos: el perfil sale de ahí). Mirá en la ficha qué redes tiene.
 
 ## 1. Mirar lo que hay
 
-Pedí el usuario de Instagram (y de las otras redes si tiene). Para verlo:
-- **Con Claude in Chrome** (lo mejor): abrís el perfil y leés nombre, biografía, link, destacadas, fijadas y las últimas 30 a 45 publicaciones (texto, tipo, me gusta, comentarios).
-- **Sin Chrome:** que te mande capturas del perfil y de la grilla, o leelo desde la web pública.
+Si el usuario de Instagram (y de las otras redes) no está en la ficha, preguntalo. Para verlo:
+- **Con Claude in Chrome:** abrís el perfil y leés nombre, biografía, link, destacadas, fijadas y las últimas 30 a 45 publicaciones (texto, tipo, me gusta, comentarios).
+- **Si todavía no está Chrome:** leelo desde la web pública mientras se suma. Capturas solo si no hay otra forma.
 - Si Metricool ya está conectado, sumá los números de las publicaciones de ahí.
 
 Si **no tiene cuenta** de alguna red, se crea en el paso 4. Si tiene Instagram personal, hay que pasarlo a **cuenta profesional** (hace falta para anuncios y para Metricool).
@@ -76,22 +80,21 @@ Ahora:
 
 Proponé 2 versiones de biografía y que elija. Mostrale "Lo urgente", la biografía y cuántas publicaciones archivar:
 ```
-1. Aplicar los cambios yo desde tu navegador
-2. Me paso la lista y lo hago yo
-3. Quiero ajustar algo
+1. Aplicalos vos en mi Instagram (recomendado)
+2. Quiero ajustar algo
 ```
 
 ## 4. Aplicar (con su OK)
 
-**Opción 1, con Claude in Chrome:** la persona tiene que tener la sesión de Instagram abierta en Chrome (si no, que inicie sesión ella).
+**Con Claude in Chrome:** abrí vos instagram.com en su Chrome. Si no tiene la sesión abierta, decile solo: "Escribí tu usuario y tu contraseña de Instagram y tocá Iniciar sesión. Avisame cuando entres."
 - Cambiás nombre, biografía, link, categoría y botones desde "Editar perfil". Antes de guardar cada pantalla, decile qué vas a guardar.
 - Archivás las publicaciones de la lista, una por una (tres puntos, Archivar). Nunca "Eliminar".
-- Las destacadas necesitan historias publicadas: armá las portadas y las historias con `historias` y dejalas para cuando estén.
+- Las destacadas necesitan historias publicadas: armá las portadas y las historias con `historias`. Si Metricool está conectado, con su "sí" las publicás vos desde ahí; después armás cada destacada desde su perfil en Chrome. La página de Instagram casi nunca deja crear destacadas, así que contá con que ese es el único paso en el celular: le decís exactamente qué tocar.
 - Pasar a cuenta profesional: Configuración, Tipo de cuenta, Cambiar a profesional, elegir Empresa y la categoría. Con su OK.
 
-**Opción 2:** la lista paso a paso, corta, en el orden en que se hace en el celular, y la biografía lista para copiar (copiala al portapapeles con `bash herramientas/sistema.sh copiar <archivo>`).
+**Solo si no hay forma de usar Chrome:** la lista paso a paso, corta, en el orden en que se hace en el celular, y la biografía copiada al portapapeles (`bash herramientas/sistema.sh copiar <archivo>`).
 
-**Si no tiene la cuenta:** la crea ella en el celular (pide el correo o teléfono y la contraseña); vos le decís qué poner en cada campo. Después seguís con el paso 4.
+**Si no tiene la cuenta:** con su "sí" para crearla, la creás vos en instagram.com, en su Chrome: completás correo (se lo preguntás si no está en la ficha), nombre y usuario. Ella solo escribe la contraseña nueva y el código que le llega. Después la pasás a profesional y seguís con el paso 4.
 
 ## 5. Las otras redes
 
@@ -101,7 +104,7 @@ Con la auditoría de Instagram aprobada, proponé las secundarias, de a una, seg
 - **YouTube:** canal con el nombre del negocio, descripción con la oferta y el link. Recibe los reels como Shorts. Videos largos solo si la persona quiere y le sirve a su cliente (por ejemplo, explicar un tratamiento o un proceso caro).
 - **Google (Perfil de Empresa en Google Maps):** si atiende en un lugar o en una zona, es el que más clientes trae sin pagar. Tiene su propio paso, `google-mi-negocio`: creación, verificación, optimización y reseñas. Si no está en el recorrido, proponelo.
 
-Mismo mecanismo: auditoría corta, cambios, aplicar con su OK.
+Mismo mecanismo: auditoría corta, cambios, y los aplicás vos en su Chrome con su OK. Si alguna red no existe, con su "sí" la creás vos (la página de Facebook desde su portafolio, como en `conectar-meta`; TikTok en tiktok.com; el canal de YouTube con su cuenta de Google). Ella solo inicia sesión, escribe la contraseña nueva, los códigos y su fecha de nacimiento, y resuelve las pruebas de "no soy un robot" si aparecen. La vinculación de Instagram y Facebook en el Centro de cuentas también la hacés vos.
 
 ## 6. Cierre
 

@@ -1,6 +1,6 @@
 ---
 name: diagnostico
-description: Diagnóstico de entrada del Sistema de Adquisición. Mira sus redes, hace 5 preguntas como máximo, ubica el negocio en uno de los 4 puntos de partida (arrancando, vende sin sistema, invierte poco, mucho volumen y poca calidad), guarda la ficha, arma su recorrido y le deja algo listo para usar el mismo día. Usar cuando la persona arranca por primera vez, cuando suma un negocio nuevo o cuando pide "rehacer el diagnóstico".
+description: Diagnóstico de entrada de Socio C3. Mira sus redes, hace 5 preguntas como máximo, ubica el negocio en uno de los 4 puntos de partida (arrancando, vende sin sistema, invierte poco, mucho volumen y poca calidad), guarda la ficha, arma su recorrido y le deja algo listo para usar el mismo día. Usar cuando la persona arranca por primera vez, cuando suma un negocio nuevo o cuando pide "rehacer el diagnóstico".
 ---
 
 # Diagnóstico
@@ -143,12 +143,12 @@ Escribí el identificador en `mi-negocio/.activo`.
 
 Antes de seguir con el recorrido, la persona se lleva algo que puede usar en el momento. Hacelo vos, con lo que ya sabés, en menos de 10 minutos:
 
-- **Ya le escriben clientes (B, C y D):** qué contestar cuando preguntan el precio. Tres mensajes cortos con la forma de `guion-venta`: el saludo con una pregunta, cómo dar el precio y cómo invitar al próximo paso. Guardalo en `entregas/ventas/primera-respuesta.md` (título: "Qué contestar cuando preguntan el precio") y copialo con `bash herramientas/sistema.sh copiar <archivo>`.
+- **Ya le escriben clientes (B, C y D):** qué contestar cuando preguntan el precio. Tres mensajes cortos con la forma de `guion-venta`: el saludo con una pregunta, cómo dar el precio y cómo invitar al próximo paso. Guardalo en `entregas/ventas/primera-respuesta.md` (título: "Qué contestar cuando preguntan el precio"). Guardá además cada mensaje limpio, solo el texto que se manda, en `primera-respuesta-1.txt`, `-2.txt` y `-3.txt`, y copiá el primero con `bash herramientas/sistema.sh copiar <archivo>`. Si no sabés un precio concreto, no lo inventes: preguntáselo antes (una pregunta).
 - **Recién arranca (A):** el mensaje para contarle a sus conocidos qué vende y pedirles que la recomienden. Guardalo en `entregas/ventas/primer-mensaje.md` (título: "Mensaje para contarle a tus conocidos").
 
 Decile qué hacer, una sola cosa: "Ya está copiado. Abrí WhatsApp, guardalo en un chat con vos y usalo con el próximo que te escriba."
 
-Es una primera versión: el paso `guion-venta` del recorrido sigue pendiente y la mejora.
+Es una primera versión: el paso `venta` del recorrido sigue pendiente y la mejora.
 
 ## Paso 6. Mostrarle su oficina
 

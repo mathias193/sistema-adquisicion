@@ -22,7 +22,7 @@ Avisá en una línea qué vas a hacer y cuánto tarda: unas 12 preguntas, 10 min
 ### 1. Entrevista (una pregunta por mensaje, con ejemplo)
 
 Bloque 1, sus mejores clientes:
-1. "Pensá en tus 3 a 5 mejores clientes del último año. Contame de cada uno: a qué se dedica, edad aproximada y dónde vive." (ej: "Laura, 45, abogada, Palermo; Juan, 60, jubilado, Belgrano")
+1. "Pensá en tus mejores clientes del último año. Contame de uno o de varios, como te salga: qué hacen, más o menos qué edad tienen y de qué zona son." (ej: "Laura, 45, abogada, de Palermo")
 2. "¿Por qué son los mejores? ¿Pagaron más, fueron fáciles, te recomendaron?"
 3. "¿Cómo llegó cada uno?" (referido, Instagram, Google, pasaba por la puerta)
 4. "¿Qué problema tenían cuando te escribieron por primera vez? Si te acordás lo que te dijeron, con sus palabras, mejor."
@@ -34,7 +34,7 @@ Bloque 2, antes de comprar:
 8. "¿Quién decide la compra? ¿El que te escribe, su pareja, un socio?"
 9. "¿Cuánto tarda desde que te consultan hasta que pagan?"
 10. "¿Qué probaron antes de llegar a vos? Otro profesional, hacerlo solos, una solución más barata."
-11. "¿Contra quién te comparan? Nombrame 2 o 3, y por qué te eligen a vos."
+11. "¿Contra quién te comparan? Si sabés, nombrame alguno."
 
 Solo en el punto D, sumá:
 12. "¿A partir de qué presupuesto vale la pena atender a alguien, y debajo de cuál no?" Y "de 10 que te escriben, ¿cuántos podrían pagar de verdad?"

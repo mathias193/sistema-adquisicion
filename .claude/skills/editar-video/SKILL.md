@@ -64,7 +64,7 @@ bash herramientas/sistema.sh render <carpeta-del-video> <nombre-final>
 ## 6. Entregar
 
 ```
-Listo: tu video quedó en mi-negocio/{negocio}/entregas/contenido/videos/{carpeta}/salida/{nombre}.mp4
+Listo: tu video está editado. Lo ves en tu oficina.
 Dura 58 s. Corté 14 repeticiones y dejé la mejor toma de cada frase.
 
 1. Aprobar

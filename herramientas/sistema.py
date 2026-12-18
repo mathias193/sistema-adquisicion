@@ -1,10 +1,11 @@
-"""Herramientas del Sistema de Adquisición, iguales en Mac y en Windows.
+"""Herramientas de Socio C3, iguales en Mac y en Windows.
 
 Se llama siempre con:  bash herramientas/sistema.sh <orden> ...
   revisar                          qué programas hay y cuáles faltan (no instala nada)
   instalar                         instala lo que falta para video e imágenes (con el OK de la persona)
   preparar <carpeta>               transcribe y prepara los videos crudos
   armar <carpeta>                  arma los cortes desde edicion.json
+  transcribir <archivo>            pasa a texto una llamada o un audio (para revisar ventas)
   render <carpeta> [nombre]        genera el video final y la hoja para revisar
   imagenes <carpeta>               genera las láminas de un carrusel o de historias
   panel [--abrir]                  actualiza la oficina (y la abre)
@@ -232,7 +233,7 @@ def main():
             simples[orden](*args)
         except TypeError as e:
             sys.exit(f"Uso incorrecto de {orden}: {e}")
-    elif orden in ("preparar", "armar"):
+    elif orden in ("preparar", "armar", "transcribir"):
         con_venv(f"{orden}.py", args)
     elif orden == "panel":
         correr([sys.executable, AQUI / "panel" / "armar.py"])

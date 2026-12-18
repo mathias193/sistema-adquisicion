@@ -1,11 +1,11 @@
 #!/bin/bash
-# Instalador del Sistema de Adquisición · Rostagnol Media (Mac)
+# Instalador de Socio C3, de Rostagnol Media (Mac)
 # Se usa una sola vez. Después el sistema se actualiza solo cada vez que lo abrís.
 REPO="https://github.com/mathias193/sistema-adquisicion.git"
 DESTINO="$HOME/Documents/Sistema de Adquisicion"
 
 echo ""
-echo "  Sistema de Adquisición · Rostagnol Media"
+echo "  Socio C3, de Rostagnol Media"
 echo "  ----------------------------------------"
 echo ""
 

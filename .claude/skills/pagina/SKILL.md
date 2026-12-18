@@ -60,7 +60,7 @@ Mirala antes de mostrarla: abrila en el navegador (o con Claude in Chrome en tam
 
 Vercel es un servicio que publica páginas gratis. La primera vez:
 1. Revisá que esté Node (`bash herramientas/sistema.sh revisar`); si falta, `preparar-equipo`.
-2. Que la persona tenga cuenta en Vercel: si no, `npx vercel login` abre el navegador y la crea o inicia sesión ella (con Google, GitHub o correo). Plan gratis (Hobby).
+2. Cuenta en Vercel: corré vos `npx vercel login`, que abre su navegador. Si no tiene cuenta, con su "sí" la creás ahí con su cuenta de Google (plan gratis, Hobby). Ella solo elige su cuenta de Google o escribe la contraseña y toca confirmar: decile solo eso.
 3. Publicá desde la carpeta del sitio: `npx vercel deploy --prod --yes` (la primera vez crea el proyecto con el nombre del negocio). Te devuelve un link `.vercel.app`: la página ya está en el aire.
 
 Publicar es publicar en su nombre: hacelo después del "Aprobar y publicar".
@@ -78,9 +78,9 @@ Publicar es publicar en su nombre: hacelo después del "Aprobar y publicar".
 **Si no tiene:** proponé 3 a 5 opciones cortas, fáciles de dictar, con el nombre del negocio o el servicio y la zona. Revisá disponibilidad y precio: `npx vercel domains check {dominio}` y `npx vercel domains price {dominio}`. Mostrá las disponibles con su precio por año.
 - **Comprar un dominio es gastar plata y no se devuelve.** Pedí el "sí" con el dominio exacto y el precio: "Compro clinicasonrisa.com.ar por US$X al año, no tiene devolución. ¿Confirmás?".
 - Con el sí: `npx vercel domains buy {dominio}`. Si Vercel pide la tarjeta o confirmar en pantalla, lo hace ella (el comando muestra qué falta).
-- Algunas terminaciones de país (por ejemplo `.com.ar` o `.com.uy`) no se compran en Vercel: se registran en el registro de su país (NIC Argentina, por ejemplo) y se conectan igual. Si es el caso, guiala paso a paso; el trámite y el pago los hace ella.
+- Algunas terminaciones de país (por ejemplo `.com.ar` o `.com.uy`) no se compran en Vercel: se registran en el registro de su país (NIC Argentina, por ejemplo) y se conectan igual. Si es el caso, el trámite lo hacés vos en su Chrome: abrís la página, buscás el dominio y completás los datos. Ella solo inicia sesión (en Argentina, con su clave fiscal), escribe los números de documento que pidan (DNI, CUIT), y paga con su tarjeta, después de su "sí" con el precio.
 
-**Conectar el dominio:** `npx vercel domains add {dominio}` en el proyecto (o `npx vercel alias`). Si el dominio se compró en Vercel, queda solo. Si es de otro lado, Vercel dice qué registros DNS cambiar: guiala en el panel de su proveedor (con Claude in Chrome si está), o pasale el dato exacto. Probá hasta que cargue con `https`.
+**Conectar el dominio:** `npx vercel domains add {dominio}` en el proyecto (o `npx vercel alias`). Si el dominio se compró en Vercel, queda solo. Si es de otro lado, Vercel dice qué registros cambiar (los DNS, la dirección que dice dónde vive la página): los cambiás vos en el panel de su proveedor, en su Chrome, con su OK. Ella solo inicia sesión. Si Claude in Chrome no está, le abrís la página para sumarlo (como en `conectar-meta`). Probá hasta que cargue con `https`.
 
 ## 5. Entrega
 

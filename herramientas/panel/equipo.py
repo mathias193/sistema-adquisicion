@@ -7,8 +7,8 @@ AGENTES = {
     "video": {"lado": "captacion", "nombre": "Video", "hace": "Edita los videos que grabás con el celular.", "pedir": "tengo un video para editar"},
     "pagina": {"lado": "captacion", "nombre": "Página", "hace": "Arma tu página y la publica.", "pedir": "quiero mi página"},
     "anuncios": {"lado": "captacion", "nombre": "Anuncios", "hace": "Mira qué anuncios funcionan en tu rubro, escribe los tuyos y arma la campaña.", "pedir": "mostrame qué anuncios funcionan en mi rubro"},
-    "ventas": {"lado": "conversion", "nombre": "Ventas", "hace": "Te dice qué contestar por WhatsApp para que compren.", "pedir": "ayudame a contestar un mensaje"},
-    "numeros": {"lado": "conversion", "nombre": "Números", "hace": "Mira cómo te fue en la semana y qué conviene corregir.", "pedir": "cómo me fue esta semana"},
+    "ventas": {"lado": "conversion", "nombre": "Ventas", "hace": "Mira cómo vendés y te dice qué mejorar para que te compren.", "pedir": "ayudame a contestar un mensaje"},
+    "numeros": {"lado": "conversion", "nombre": "Números", "hace": "Arma tu semana y mira cómo te fue, cada semana y cada mes.", "pedir": "cómo me fue esta semana"},
 }
 
 # skill: (personaje, lo que dice mientras trabaja, para qué sirve)
@@ -39,6 +39,9 @@ _S = {
     "campana-simple": ("anuncios", "Armando tu campaña", "Salir a buscar clientes, siempre con tu permiso"),
     "revisar-cuenta": ("anuncios", "Revisando tus anuncios", "Saber qué funciona y qué está gastando de más"),
     "analisis-trafico": ("anuncios", "Viendo de dónde viene cada mensaje", "Encontrar de dónde vienen los que no compran"),
+    "venta": ("ventas", "Revisando cómo vendés", "Que el que te escribe termine comprando"),
+    "campana-seguidores": ("anuncios", "Armando tu campaña de seguidores", "Que te sigan los que pueden ser clientes"),
+    "semana": ("numeros", "Armando tu semana", "Saber qué te toca cada día, sin depender de las ganas"),
     "guion-venta": ("ventas", "Escribiendo qué contestar", "Que el que te escribe termine comprando"),
     "medicion": ("numeros", "Conectando tus ventas", "Que los anuncios busquen gente como la que compra"),
     "revision-semanal": ("numeros", "Mirando los números", "Ver qué funcionó y corregir"),

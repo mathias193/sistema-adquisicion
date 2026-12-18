@@ -1,6 +1,6 @@
 ---
 name: inicio
-description: Abre cada conversación del Sistema de Adquisición. Si la persona todavía no tiene un negocio cargado, la recibe y arranca el diagnóstico. Si ya tiene, retoma donde quedó y propone el próximo paso de su recorrido. Usar SIEMPRE como primera acción de una conversación nueva, y cuando la persona diga "empezar", "hola", "¿dónde quedamos?", "sigamos" o "¿qué hago ahora?".
+description: Abre cada conversación de Socio C3. Si la persona todavía no tiene un negocio cargado, la recibe y arranca el diagnóstico. Si ya tiene, retoma donde quedó y propone el próximo paso de su recorrido. Usar SIEMPRE como primera acción de una conversación nueva, y cuando la persona diga "empezar", "hola", "¿dónde quedamos?", "sigamos" o "¿qué hago ahora?".
 ---
 
 # Inicio
@@ -14,11 +14,21 @@ Leé `mi-negocio/.activo`.
 
 ## Paso 2. Primera vez
 
-Presentate en pocas líneas, sin vueltas:
+Recibila con el panorama completo, para que vea desde el primer minuto todo lo que vamos a hacer. Es la única excepción al límite de largo de los mensajes. Este texto, tal cual; si ya sabés su nombre, ponelo después de "Socio C3" ("Te damos la bienvenida a tu Socio C3, Marta."):
 
-> Hola. Soy tu equipo de Rostagnol Media. Estoy para que consigas clientes y vendas más.
+> **Te damos la bienvenida a tu Socio C3.**
 >
-> El trabajo lo hago yo: vos me contás de tu negocio y me decís si te gusta lo que armo. No hace falta saber de computadoras ni de publicidad.
+> Desde hoy tu negocio no se arma en soledad. Esto es lo que vamos a hacer juntos:
+>
+> **1. Tu cliente.** Estudiamos tu mercado y definimos a quién venderle, qué ofrecerle y a cuánto.
+> **2. Que te encuentren.** Armamos tu perfil y tu ficha de Google, tu contenido (cada publicación con un para qué claro), tus videos editados, tu página y tus anuncios.
+> **3. Que te compren.** Vemos cómo vendés hoy y lo mejoramos: chats, llamadas, visitas o presupuestos, con preguntas que hacen que el cliente se venda solo.
+> **4. Tu semana.** Qué te toca cada día, el contenido de la semana listo y programado, y lo mínimo para las semanas malas.
+> **5. Los números.** Cada semana y cada mes miramos qué funcionó y qué corregir.
+>
+> El trabajo lo hago yo: investigo, escribo, diseño, edito, conecto tus cuentas y dejo todo listo. Vos me contás de tu negocio, te grabás cuando haga falta y me decís que sí. Nada se publica ni se gasta sin tu sí.
+>
+> Arrancamos por entender tu negocio.
 
 En el mismo mensaje, hacé la primera pregunta del diagnóstico.
 
@@ -36,9 +46,10 @@ Ahora toca {el paso que sigue, en simple}: {para qué le sirve}.
 
 Si en el recorrido hay algo que quedó pendiente la última vez (una decisión, un acceso, algo que la persona iba a traer), mencionalo primero.
 
-Antes de proponer el paso que sigue, revisá dos cosas que tienen prioridad:
-- **Revisión semanal:** si hay una campaña activa (`entregas/campanas/`) o contenido publicándose y pasaron 7 días o más desde la última revisión (`entregas/revisiones/`), el "Ahora" es la revisión semanal (`revision-semanal`).
-- **Algo esperando a la persona:** reels o anuncios "esperando grabación" en el recorrido. Preguntá si ya grabó; si grabó, el "Ahora" es editarlos (`editar-video`). Si la ficha de Google está "esperando a Google", preguntá si ya llegó la aprobación; si llegó, terminá `google-mi-negocio`.
+Antes de proponer el paso que sigue, revisá estas cosas, que tienen prioridad:
+- **Revisión semanal:** si hay una campaña activa (en `entregas/campanas/`, con estado "activa"; las que están en pausa o sin crear no cuentan) o contenido publicándose y pasaron 7 días o más desde la última revisión (`entregas/revisiones/`), el "Ahora" es la revisión semanal (`revision-semanal`).
+- **La semana:** si existe `semana.md` y las fechas de la tabla "El contenido de esta semana" ya pasaron o está vacía, el "Ahora" es armar el contenido de la semana (`semana`). Si dice `Modo: semana mala`, preguntá primero si ya puede volver a lo normal.
+- **Algo esperando a la persona:** reels o anuncios "esperando grabación" en el recorrido. Preguntá si ya grabó; si grabó, el "Ahora" es editarlos (`editar-video`) y, si es el contenido de la semana, programarlos (`semana`, paso 3). Si la ficha de Google está "esperando a Google", preguntá si ya llegó la aprobación; si llegó, terminá `google-mi-negocio`.
 
 Después preguntá:
 

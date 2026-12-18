@@ -1,6 +1,6 @@
 ---
 name: mi-negocio
-description: Muestra, actualiza o cambia el negocio activo del Sistema de Adquisición. Sirve para ver la ficha, corregir un dato, sumar un negocio nuevo o pasar a trabajar en otro. Usar cuando la persona diga "cambiar de negocio", "tengo otro negocio", "actualizá mi ficha", "cambió el precio", "mis negocios" o similar.
+description: Muestra, actualiza o cambia el negocio activo de Socio C3. Sirve para ver la ficha, corregir un dato, sumar un negocio nuevo o pasar a trabajar en otro. Usar cuando la persona diga "cambiar de negocio", "tengo otro negocio", "actualizá mi ficha", "cambió el precio", "mis negocios" o similar.
 ---
 
 # Mi negocio

@@ -4,7 +4,11 @@ Cada recorrido es el orden recomendado. Se adapta al caso de cada negocio (ver e
 
 Los nombres de la columna "Skill" son los del sistema. Algunos todavía se están construyendo: si un paso no tiene su skill disponible, queda como pendiente y se sigue con el siguiente que se pueda hacer.
 
-**El guion de venta va temprano:** si ya le escriben, es donde más rápido se nota. Y nunca se prende una campaña sin saber qué contestar.
+**La venta va temprano:** si ya le escriben, es donde más rápido se nota. Y nunca se prende una campaña sin saber qué contestar. El paso es `venta`, que elige la forma de vender que le conviene (el guion de WhatsApp, `guion-venta`, es una de sus opciones).
+
+**Las dos campañas de Meta:** primero la de seguidores (`campana-seguidores`) y después la de mensajes (`campana-simple`). Si `meta-o-google` eligió Google, la de seguidores igual se puede hacer en Instagram, si hay presupuesto.
+
+**La semana:** apenas hay contenido y calendario, va `semana`: la rutina por días que se ve en la oficina.
 
 **Ficha de Google:** en los cuatro recorridos, si el negocio atiende en un local o en una zona, va `google-mi-negocio` justo después de `perfiles`. Si `meta-o-google` elige Google, es obligatorio antes de conectar Google.
 
@@ -25,13 +29,15 @@ Todavía no sabe bien cuál es su mercado ni tiene estrategia. Lo primero es ent
 | 7 | Estrategia de contenido | `estrategia-contenido` | Qué publicar, para quién y para qué |
 | 8 | Primer contenido | `reels`, `carruseles`, `historias` | Las primeras publicaciones, con técnicas que venden |
 | 9 | Calendario y Metricool | `calendario`, `conectar-metricool` | Publicar seguido sin depender de las ganas |
-| 10 | Página, si hace falta | `pagina` | Un lugar propio a donde mandar a la gente |
-| 11 | Conectar anuncios | `conectar-meta` o `conectar-google` | Según lo que salió en ¿Meta o Google? |
-| 12 | Anuncios que funcionan en tu rubro | `anuncios-ganadores` | Mirar qué les funciona a otros antes de gastar |
-| 13 | Primeros anuncios | `anuncios` | Guiones y textos para su cliente ideal |
-| 14 | Guion de venta | `guion-venta` | Qué contestar cuando escriben, para que compren |
-| 15 | Campaña simple | `campana-simple` | Una campaña chica y bien hecha, en pausa hasta que la apruebe |
-| 16 | Revisión semanal | `revision-semanal` | Mirar qué funcionó y corregir |
+| 10 | Tu semana | `semana` | Qué toca cada día, el contenido de la semana programado y lo mínimo en las semanas malas |
+| 11 | Página, si hace falta | `pagina` | Un lugar propio a donde mandar a la gente |
+| 12 | Conectar anuncios | `conectar-meta` o `conectar-google` | Según lo que salió en ¿Meta o Google? |
+| 13 | Anuncios que funcionan en tu rubro | `anuncios-ganadores` | Mirar qué les funciona a otros antes de gastar |
+| 14 | Primeros anuncios | `anuncios` | Guiones y textos para su cliente ideal |
+| 15 | Cómo vender | `venta` | Qué contestar cuando escriben, para que compren |
+| 16 | Campaña de seguidores | `campana-seguidores` | Sumar seguidores que pueden ser clientes, con poca plata y en pausa hasta que la apruebe |
+| 17 | Campaña simple | `campana-simple` | Una campaña chica y bien hecha, en pausa hasta que la apruebe |
+| 18 | Revisión semanal | `revision-semanal` | Mirar qué funcionó y corregir |
 
 ---
 
@@ -43,18 +49,20 @@ Ya tiene clientes, pero le llegan por recomendación o de casualidad. No control
 |---|---|---|---|
 | 1 | Cliente ideal desde sus mejores clientes | `cliente-ideal` | Encontrar el patrón de los que mejor pagan y menos problemas dan |
 | 2 | Oferta y precio | `oferta` | Ordenar qué vende y cómo lo presenta |
-| 3 | Guion de venta | `guion-venta` | Que el que escribe compre |
+| 3 | Cómo vender | `venta` | Que el que escribe compre |
 | 4 | Auditar o armar los perfiles | `perfiles` | Que el perfil le hable al cliente ideal y no a cualquiera |
 | 5 | Estrategia de contenido | `estrategia-contenido` | Qué publicar y para qué |
 | 6 | Contenido | `reels`, `carruseles`, `historias` | Publicaciones que atraen y venden |
 | 7 | Calendario y Metricool | `calendario`, `conectar-metricool` | Publicar seguido y ver qué rinde |
-| 8 | ¿Meta o Google? | `meta-o-google` | Elegir por dónde arrancar con anuncios |
-| 9 | Página, si hace falta | `pagina` | Un lugar propio a donde mandar a la gente |
-| 10 | Conectar anuncios | `conectar-meta` o `conectar-google` | Según lo que salió en ¿Meta o Google? |
-| 11 | Anuncios que funcionan en tu rubro | `anuncios-ganadores` | Mirar qué les funciona a otros antes de gastar |
-| 12 | Anuncios | `anuncios` | Guiones y textos para su cliente ideal |
-| 13 | Campaña simple | `campana-simple` | Una campaña bien hecha, en pausa hasta que la apruebe |
-| 14 | Revisión semanal | `revision-semanal` | Mirar qué funcionó y corregir |
+| 8 | Tu semana | `semana` | Qué toca cada día, el contenido de la semana programado y lo mínimo en las semanas malas |
+| 9 | ¿Meta o Google? | `meta-o-google` | Elegir por dónde arrancar con anuncios |
+| 10 | Página, si hace falta | `pagina` | Un lugar propio a donde mandar a la gente |
+| 11 | Conectar anuncios | `conectar-meta` o `conectar-google` | Según lo que salió en ¿Meta o Google? |
+| 12 | Anuncios que funcionan en tu rubro | `anuncios-ganadores` | Mirar qué les funciona a otros antes de gastar |
+| 13 | Anuncios | `anuncios` | Guiones y textos para su cliente ideal |
+| 14 | Campaña de seguidores | `campana-seguidores` | Sumar seguidores que pueden ser clientes, con poca plata y en pausa hasta que la apruebe |
+| 15 | Campaña simple | `campana-simple` | Una campaña bien hecha, en pausa hasta que la apruebe |
+| 16 | Revisión semanal | `revision-semanal` | Mirar qué funcionó y corregir |
 
 ---
 
@@ -65,16 +73,18 @@ Ya pone algo de plata en anuncios. Lo mejor es armar todo simple: conectar sus c
 | # | Paso | Skill | Para qué |
 |---|---|---|---|
 | 1 | Cliente ideal | `cliente-ideal` | Confirmar a quién le tienen que hablar los anuncios |
-| 2 | Guion de venta | `guion-venta` | Que lo que llega, compre |
+| 2 | Cómo vender | `venta` | Que lo que llega, compre |
 | 3 | Conectar sus cuentas | `conectar-meta`, `conectar-google`, `conectar-metricool` | Manejar todo desde acá |
 | 4 | Revisar lo que tiene | `revisar-cuenta` | Qué campañas hay, qué gasta y qué trae, en simple |
 | 5 | Auditar los perfiles | `perfiles` | El anuncio manda gente al perfil: tiene que estar a la altura |
 | 6 | Estrategia de contenido | `estrategia-contenido` | Que el orgánico acompañe a los anuncios |
 | 7 | Anuncios que funcionan en tu rubro | `anuncios-ganadores` | Mirar qué les funciona a otros antes de gastar |
 | 8 | Anuncios nuevos | `anuncios` | Guiones y textos para su cliente ideal |
-| 9 | Campaña simple | `campana-simple` | Reemplazar lo que no funciona por una campaña ordenada |
-| 10 | Contenido y calendario | `reels`, `carruseles`, `historias`, `calendario` | Sostener el perfil activo |
-| 11 | Revisión semanal | `revision-semanal` | Mirar qué funcionó y corregir |
+| 9 | Campaña de seguidores | `campana-seguidores` | Sumar seguidores que pueden ser clientes, con poca plata y en pausa hasta que la apruebe |
+| 10 | Campaña simple | `campana-simple` | Reemplazar lo que no funciona por una campaña ordenada |
+| 11 | Contenido y calendario | `reels`, `carruseles`, `historias`, `calendario` | Sostener el perfil activo |
+| 12 | Tu semana | `semana` | Qué toca cada día, el contenido de la semana programado y lo mínimo en las semanas malas |
+| 13 | Revisión semanal | `revision-semanal` | Mirar qué funcionó y corregir |
 
 ---
 
@@ -87,10 +97,11 @@ Le escribe mucha gente y compra poca. **Es el único punto de partida al que se 
 | 1 | Cliente ideal | `cliente-ideal` | Separar al que puede pagar del que no |
 | 2 | Conectar sus cuentas | `conectar-meta`, `conectar-google`, `conectar-metricool` | Ver todo desde acá |
 | 3 | Análisis de calidad | `analisis-trafico` | De dónde viene la gente que no compra y por qué |
-| 4 | Guion de venta y filtro | `guion-venta` | Calificar rápido y no perder tiempo con quien no puede comprar |
+| 4 | Cómo vender y filtrar | `venta` | Calificar rápido y no perder tiempo con quien no puede comprar |
 | 5 | Anuncios que funcionan en tu rubro | `anuncios-ganadores` | Mirar qué les funciona a otros antes de gastar |
 | 6 | Anuncios que filtran | `anuncios` | Que el anuncio espante al que no es |
 | 7 | Medición de reuniones y ventas | `medicion` | Que la campaña aprenda de quién compra, no de quién escribe |
 | 8 | Auditar los perfiles | `perfiles` | Que el perfil también filtre |
 | 9 | Contenido | `estrategia-contenido`, `reels`, `carruseles`, `historias` | Atraer más del cliente que paga |
-| 10 | Revisión semanal | `revision-semanal` | Mirar costo por reunión y por venta, y corregir |
+| 10 | Tu semana | `semana` | Qué toca cada día, el contenido de la semana programado y lo mínimo en las semanas malas |
+| 11 | Revisión semanal | `revision-semanal` | Mirar costo por reunión y por venta, y corregir |

@@ -1,6 +1,6 @@
 ---
 name: preparar-equipo
-description: Revisa la computadora de la persona e instala lo que falta para que el Sistema de Adquisición pueda hacer todo (editar video, transcribir, publicar páginas). Explica en simple qué va a instalar y para qué, pide el OK y lo instala. Usar antes de la primera edición de video, cuando otro skill avisa que falta un programa, o cuando la persona dice "preparame la compu", "instalá lo que haga falta" o algo falla por un programa que no está.
+description: Revisa la computadora de la persona e instala lo que falta para que Socio C3 pueda hacer todo (editar video, transcribir, publicar páginas). Explica en simple qué va a instalar y para qué, pide el OK y lo instala. Usar antes de la primera edición de video, cuando otro skill avisa que falta un programa, o cuando la persona dice "preparame la compu", "instalá lo que haga falta" o algo falla por un programa que no está.
 ---
 
 # Preparar el equipo
@@ -35,15 +35,16 @@ Si el espacio libre (línea `ESPACIO`) es menor a 5 GB, avisalo antes.
 
 ### Si falta Homebrew (solo Mac)
 
-Homebrew es el instalador de programas de Mac y pide la contraseña de la computadora, así que lo corre la persona. Guiala así:
+Homebrew es el instalador de programas de Mac y pide la contraseña de la computadora, que solo puede escribir ella. Igual lo dejás todo armado: abrí vos una ventana con la instalación ya escrita y corriendo:
 
-1. "Abrí la app Terminal (Comando + espacio, escribí Terminal y Enter)."
-2. "Pegá esto y apretá Enter:" y dale el comando:
-   `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-3. "Cuando pida la contraseña, escribí la de tu Mac (no se ve mientras escribís, es normal) y Enter."
-4. "Al final, si te muestra unas líneas que dicen 'Next steps', copialas y pegámelas acá."
+```
+# Antes, avisale en una línea: "Va a aparecer un cartel pidiendo permiso para usar Terminal: tocá Aceptar."
+osascript -e 'tell application "Terminal" to do script "/bin/bash -c \"$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)\""' -e 'tell application "Terminal" to activate'
+```
 
-Si te pega las líneas de "Next steps", corré vos los comandos `echo ... >> ~/.zprofile` y `eval ...` que aparecen ahí. Después volvé al Paso 1.
+Decile solo esto: "Se abrió una ventana negra. Escribí la contraseña de tu Mac (no se ve mientras escribís, es normal) y apretá Enter. Si te pide apretar Enter otra vez, apretalo. Avisame cuando termine."
+
+Cuando avise, fijate vos que exista `/opt/homebrew/bin/brew` (o `/usr/local/bin/brew` en Mac con Intel) y dejalo andando para siempre, sin pedirle nada: sumá `eval "$(/opt/homebrew/bin/brew shellenv)"` (con la ruta que corresponda) a `~/.zprofile` si no está, y correlo también en esta sesión. Después volvé al Paso 1.
 
 ### Todo lo demás
 
@@ -57,10 +58,11 @@ Si algo falla, leé el error, arreglalo vos si podés (por ejemplo, volver a cor
 
 ## Windows
 
-- Si dice `FALTA python` o `FALTA winget`, que vuelva a pegar la línea de instalación del sistema en PowerShell: instala los programas de base. `winget` se actualiza en Microsoft Store, con el nombre "Instalador de aplicación".
-- Si Windows muestra un cartel pidiendo permiso, que toque "Sí".
+- Si dice `FALTA python`, instalalo vos: `winget install -e --id Python.Python.3.12 --accept-package-agreements --accept-source-agreements`, y volvé al Paso 1.
+- Si dice `FALTA winget`, abrí vos la tienda en la página del "Instalador de aplicación": `cmd //c start ms-windows-store://pdp/?productid=9NBLGGH4NNS1`. Decile solo: "Se abrió la tienda de Microsoft. Tocá el botón Obtener o Actualizar y avisame." Después seguí vos.
+- Si Windows muestra un cartel pidiendo permiso, eso lo toca ella: avisale antes que va a aparecer y que toque "Sí".
 - Si un programa recién instalado no aparece, que cierre Claude del todo, lo abra de nuevo y escriba "sigamos".
-- Si el transcriptor falla con un error de DLL, falta un componente de Microsoft: `winget install --id Microsoft.VCRedist.2015+.x64 -e --accept-package-agreements --accept-source-agreements`.
+- Si el transcriptor falla con un error de DLL, falta un componente de Microsoft: instalalo vos con `winget install --id Microsoft.VCRedist.2015+.x64 -e --accept-package-agreements --accept-source-agreements`.
 
 ## Mac sin Python
 

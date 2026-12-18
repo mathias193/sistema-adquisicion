@@ -12,7 +12,7 @@ SAL = Path(__file__).resolve().parents[2] / "panel"
 
 
 def main():
-    d = json.loads(sys.stdin.buffer.read().decode("utf-8") or "{}")
+    d = {} if sys.stdin.isatty() else json.loads(sys.stdin.buffer.read().decode("utf-8") or "{}")
     ev, f = d.get("hook_event_name", ""), SAL / "estado.js"
     SAL.mkdir(exist_ok=True)
     try:

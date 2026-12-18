@@ -7,6 +7,8 @@ description: Arma el guion de venta por WhatsApp del negocio para que el que esc
 
 Un anuncio que funciona trae gente al WhatsApp. Ahí se gana o se pierde la venta. Los dos errores más caros: responder tarde (el que escribe a las 23 ya consultó a otros dos, y gana el que contesta primero) y tirar el precio sin entender qué busca la persona.
 
+Es una de las opciones de `venta`: se usa cuando el negocio vende por chat. Si todavía no se hizo `venta`, el guion igual se puede armar, y las preguntas siguen el Método SPIN que está ahí (situación, problema, qué le pasa si no lo resuelve, qué cambiaría).
+
 **El objetivo del chat no es explicar todo:** es entender en pocos mensajes si esta persona es el cliente, y llevarla al primer paso de la oferta (agendar, visitar, pedir el presupuesto, pagar la seña). El que no es, se despide bien y rápido.
 
 ## 0. Contexto

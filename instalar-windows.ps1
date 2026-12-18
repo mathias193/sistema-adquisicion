@@ -1,4 +1,4 @@
-# Instalador del Sistema de Adquisicion - Rostagnol Media (Windows 10 y 11)
+# Instalador de Socio C3 - Rostagnol Media (Windows 10 y 11)
 # Se usa una sola vez. Despues el sistema se actualiza solo cada vez que se abre.
 # Sin tildes a proposito: asi se lee bien en cualquier Windows.
 & {
@@ -21,7 +21,7 @@
   function Tiene($c) { if ($c -eq 'python') { return (TienePython) } ; return [bool](Get-Command $c -ErrorAction SilentlyContinue) }
 
   Write-Host ''
-  Write-Host '  Sistema de Adquisicion - Rostagnol Media' -ForegroundColor Cyan
+  Write-Host '  Socio C3, de Rostagnol Media' -ForegroundColor Cyan
   Write-Host '  Tarda unos 10 minutos. Si Windows pregunta algo, toca "Si".'
   Write-Host ''
 

@@ -1,6 +1,6 @@
 ---
 name: reels
-description: Escribe guiones de reels y videos cortos para el negocio, listos para leer en el teleprompter (BIGVU), alineados con su cliente ideal y su estrategia de contenido: gancho de 2 segundos, desarrollo y un llamado a la acción que filtra. Varias estructuras (no hagas esto / hacé esto, gancho y desarrollo, caso con números, lista, objeción, noticia del rubro). Después de grabar, se editan con editar-video. Usar cuando la persona pida "guion para un reel", "qué grabo", "ideas de videos", o cuando el calendario marca día de grabación.
+description: Escribe guiones de reels y videos cortos para el negocio, listos para leer en el teleprompter (BIGVU), alineados con su cliente ideal, su estrategia de contenido y el método RETINA (cada guion dice para qué es y qué letras lleva): gancho de 2 segundos, desarrollo y un llamado a la acción que filtra. Varias estructuras (no hagas esto / hacé esto, gancho y desarrollo, caso con números, lista, objeción, noticia del rubro). Después de grabar, se editan con editar-video. Usar cuando la persona pida "guion para un reel", "qué grabo", "ideas de videos", o cuando el calendario marca día de grabación.
 ---
 
 # Reels
@@ -23,7 +23,11 @@ Si la persona trae un tema propio, partí de ese.
 
 ## 1. Elegir los temas
 
-De las ideas de la estrategia y de las frases, dolores y objeciones del cliente ideal. Repartí por pilar según los pesos de la estrategia. Si querés sumar un tema de actualidad del rubro (una noticia, una tendencia, un cambio de precios o de normas), buscalo y conectalo con el cliente ideal; uno por tanda como mucho.
+De las ideas de la estrategia y de las frases, dolores y objeciones del cliente ideal. Repartí por pilar según los pesos de la estrategia.
+
+Cada reel tiene un para qué, con las letras del método RETINA (ver `estrategia-contenido`): R conecta, E hace que se reconozca, T lo lleva del problema a la solución, I lo invita a comentar o escribir, N le sube el nivel de conciencia, A muestra método y autoridad. Un reel puede llevar varias letras; no es un reel por letra. En la tanda, que se repartan varias letras, no todas iguales. Revisá qué carruseles salieron hace poco: un buen carrusel también se puede pasar a reel.
+
+Si querés sumar un tema de actualidad del rubro (una noticia, una tendencia, un cambio de precios o de normas), buscalo y conectalo con el cliente ideal; uno por tanda como mucho.
 
 ## 2. Estructuras
 
@@ -48,7 +52,7 @@ Elegí la que mejor sirve a cada tema:
 - Nada de "Hola, soy…" al principio. La presentación va en el perfil.
 - Sin signos de exclamación, sin rayas largas, sin muletillas de IA, sin "no es X, es Y".
 
-**El llamado:** el de la estrategia, uno solo, que filtra.
+**El llamado:** el de la estrategia, uno solo, que filtra. Si el reel lleva I, puede invitar a comentar una palabra, diciendo para quién es, para seguir la charla por privado.
 
 **Duración:** 30 a 60 segundos leídos con calma (entre 80 y 150 palabras). Contá las palabras.
 
@@ -60,6 +64,7 @@ Cada guion así, para pegar directo en BIGVU:
 
 ```
 REEL 1 · {título de trabajo} · {pilar} · {estructura} · {N} palabras
+Para qué: {en una línea}. Letras: {ej: R + I}.
 
 {Gancho.}
 
@@ -70,7 +75,7 @@ REEL 1 · {título de trabajo} · {pilar} · {estructura} · {N} palabras
 {Llamado.}
 ```
 
-Una frase por línea y una línea en blanco entre partes: en BIGVU cada línea es una respiración. En "no hagas esto / hacé esto", separá con `TOMA 1. NO HAGAS ESTO` y `TOMA 2. HACÉ ESTO`.
+Las dos primeras líneas (título y "Para qué") son para ella, no se leen: al pegar en BIGVU van solo desde el gancho. Una frase por línea y una línea en blanco entre partes: en BIGVU cada línea es una respiración. En "no hagas esto / hacé esto", separá con `TOMA 1. NO HAGAS ESTO` y `TOMA 2. HACÉ ESTO`.
 
 Además del guion, para cada reel: **texto de portada** (4 a 6 palabras, para la miniatura) y **descripción** (2 a 4 líneas que amplían el gancho, el llamado y 3 a 5 etiquetas del rubro y la zona).
 
@@ -78,15 +83,15 @@ Además del guion, para cada reel: **texto de portada** (4 a 6 palabras, para la
 
 Guardá `mi-negocio/{negocio}/entregas/contenido/reels/{fecha}-tanda.md` con todos los guiones, portadas y descripciones.
 
-Mostrale los ganchos de todos (no los guiones enteros) y preguntá:
+Mostrale los ganchos de todos (no los guiones enteros), cada uno con su línea "Para qué: … Letras: …", y preguntá:
 ```
 1. Aprobar y pasar a grabar
 2. Quiero cambiar alguno
 ```
 
 Con la aprobación:
-1. Copiá los guiones al portapapeles (`bash herramientas/sistema.sh copiar <archivo>`) para pegar en BIGVU, o generá un archivo de texto por guion si los quiere de a uno.
-2. Si es la primera vez, dale las indicaciones de grabación de `CLAUDE.md` (teleprompter y nada más) y cómo pegar el texto en BIGVU: abrir la app, Nuevo, Teleprompter, pegar el guion, ajustar la velocidad a una lenta, grabar.
+1. Guardá cada guion limpio en su propio archivo, `entregas/contenido/reels/{fecha}-{n}-teleprompter.txt`, solo desde el gancho hasta el llamado (sin título, sin "Para qué", sin portada ni descripción). Copiá al portapapeles el del primero (`bash herramientas/sistema.sh copiar <archivo>`) y, cuando lo pegó, el siguiente.
+2. Si es la primera vez, dale las indicaciones de grabación de `CLAUDE.md` (teleprompter y nada más) y cómo pegar el texto en BIGVU: abrir la app, Nuevo, Teleprompter, pegar el guion, ajustar la velocidad a una lenta, grabar. Si tiene dudas de cómo grabar, en una línea: "Si querés ver cómo se hace, mirá esta clase: https://www.skool.com/cashflow-digital-mc3-3327/classroom/034577b1?md=c89a85f8b43740bf8a7c38b0e257761b".
 3. Decile: "Cuando los grabes, pasámelos tal como salieron y te los edito." Anotá en `recorrido.md` la tanda como "esperando grabación".
 
 Cuando llegan los videos: `editar-video`, usando el guion como referencia de qué frases van. Después, al calendario.
